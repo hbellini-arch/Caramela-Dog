@@ -1,4 +1,4 @@
-# Caramela — Doação Retro (GitHub Pages)
+# Caramela — Donate (GitHub Pages)
 
 Site estático com visual retro para arrecadação de doações via Pix destinadas aos cuidados da cadela **Caramela**, incluindo página principal de campanha e página de Termos e Política de Doações Pix.
 
