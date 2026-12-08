@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Página não encontrada — Caramela</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' rx='2' fill='%23F3E9DC'/%3E%3Cpath fill='%235E3023' d='M3 5h2v2H3zm8 0h2v2h-2zM6 3h2v2H6zm2 0h2v2H8zM5 8h6v5H5z'/%3E%3C/svg%3E">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script id="tailwind-config">
+    globalThis.tailwind = globalThis.tailwind || {};
+    globalThis.tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            'primary': '#5E3023',
+            'surface': '#F3E9DC',
+            'surface-container': '#E9DAC6',
+            'on-surface': '#5E3023',
+            'on-surface-muted': '#895737',
+            'outline': '#5E3023',
+            'accent-yellow': '#C08552',
+            'on-accent-yellow': '#2D130C',
+            'accent-pink': '#C08552',
+          },
+          fontFamily: {
+            'headline': ['"Silkscreen"', 'sans-serif'],
+            'body': ['"IBM Plex Mono"', 'sans-serif'],
+            'label': ['"IBM Plex Mono"', 'sans-serif'],
+          },
+        },
+      },
+    };
+  </script>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;600;700&amp;family=Silkscreen:wght@400;700&amp;display=swap" rel="stylesheet">
+  <style>
+    .retro-card-shadow { box-shadow: 4px 4px 0 #5E3023; }
+    .retro-btn-shadow { box-shadow: 3px 3px 0 #5E3023; }
+    .retro-btn-shadow:active:not(:disabled) { transform: translate(2px, 2px); box-shadow: 1px 1px 0 #5E3023; }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body min-h-screen flex items-center justify-center p-6">
+  <main class="max-w-lg w-full bg-surface-container border-2 border-outline rounded-md retro-card-shadow p-8 flex flex-col gap-4 text-center">
+    <span class="font-label text-xs uppercase tracking-wider text-on-surface-muted">ERRO 404</span>
+    <h1 class="font-headline text-2xl uppercase">PÁGINA NÃO ENCONTRADA</h1>
+    <p class="font-body text-sm text-on-surface">
+      O endereço acessado não existe. Volte para a página principal da campanha da Caramela.
+    </p>
+    <div class="pt-2">
+      <a href="./" class="inline-flex items-center justify-center px-6 py-2 bg-accent-yellow text-on-accent-yellow border-2 border-outline rounded retro-btn-shadow font-label text-xs uppercase tracking-wider hover:bg-accent-pink">
+        VOLTAR PARA DOAÇÕES
+      </a>
+    </div>
+  </main>
+</body>
+</html>

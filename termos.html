@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Caramela — Termos e Política de Doações Pix</title>
+  <meta name="description" content="Termos e Política de Doações Pix da campanha Caramela: caráter voluntário, destinação exclusiva, transparência e privacidade.">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' rx='2' fill='%23F3E9DC'/%3E%3Cpath fill='%235E3023' d='M3 5h2v2H3zm8 0h2v2h-2zM6 3h2v2H6zm2 0h2v2H8zM5 8h6v5H5z'/%3E%3C/svg%3E">
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#5E3023',
+        'on-primary': '#F3E9DC',
+        'surface': '#F3E9DC',
+        'surface-container': '#E9DAC6',
+        'on-surface': '#5E3023',
+        'on-surface-muted': '#895737',
+        'outline': '#5E3023',
+        'accent-pink': '#C08552',
+        'on-accent-pink': '#2D130C',
+        'accent-yellow': '#C08552',
+        'on-accent-yellow': '#2D130C',
+        'accent-blue': '#895737',
+        'on-accent-blue': '#F3E9DC',
+        'success': '#14532D',
+        'on-success': '#F3E9DC',
+        'success-container': '#DCFCE7',
+        'on-success-container': '#14532D',
+      },
+      borderRadius: {
+        'none': '0px',
+        'sm': '4px',
+        'DEFAULT': '6px',
+        'md': '8px',
+        'lg': '12px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Silkscreen"', 'sans-serif'],
+        'headline': ['"Silkscreen"', 'sans-serif'],
+        'title': ['"Silkscreen"', 'sans-serif'],
+        'body': ['"IBM Plex Mono"', 'sans-serif'],
+        'label': ['"IBM Plex Mono"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['40px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '32px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'title-sm': ['16px', { lineHeight: '22px', letterSpacing: '0.25px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-md': ['13px', { lineHeight: '16px', letterSpacing: '0.5px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.5px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '100ms',
+        'press': '80ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'press': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'press': 'linear',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;600;700&amp;family=Silkscreen:wght@400;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+  <style>
+    .retro-card-shadow { box-shadow: 4px 4px 0 #5E3023; }
+    .retro-btn-shadow { box-shadow: 3px 3px 0 #5E3023; }
+    .retro-btn-shadow:active:not(:disabled) { transform: translate(2px, 2px); box-shadow: 1px 1px 0 #5E3023; }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body min-h-[1024px]" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+  <div class="min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- Top Navigation Header (identical shell to index.html) -->
+    <header class="border-b-2 border-outline bg-surface sticky top-0 z-20">
+      <div class="max-w-6xl mx-auto px-gutter-md md:px-gutter-lg py-gutter-md flex flex-wrap items-center justify-between gap-gutter-md">
+        <a href="index.html#topo" class="font-headline text-headline-md tracking-tight uppercase text-on-surface">
+          <span data-design-text-token="headline-md">CARAMELA DOAÇÃO (pix)</span>
+        </a>
+        <nav aria-label="Navegação principal" class="flex flex-wrap items-center gap-gutter-md md:gap-gutter-lg">
+          <a href="index.html#historia" class="font-label text-label-sm uppercase hover:underline">
+            <span data-design-text-token="label-sm">HISTÓRIA</span>
+          </a>
+          <a href="index.html#pix" class="font-label text-label-sm uppercase hover:underline">
+            <span data-design-text-token="label-sm">DOAR PIX</span>
+          </a>
+          <a href="#" aria-current="page" class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs bg-accent-yellow text-on-accent-yellow border-2 border-outline rounded-sm retro-btn-shadow font-label text-label-sm uppercase">
+            <span data-design-text-token="label-sm">TERMOS PIX</span>
+          </a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="flex-1 max-w-6xl w-full mx-auto px-gutter-md md:px-gutter-lg py-gutter-lg flex flex-col gap-gutter-xl">
+
+      <!-- Page Header & Back Link -->
+      <section class="flex flex-col gap-gutter-md">
+        <div>
+          <a href="index.html" class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs bg-surface border-2 border-outline rounded-sm retro-btn-shadow font-label text-label-sm uppercase hover:bg-accent-yellow transition-colors duration-press">
+            <span class="material-symbols-outlined text-body-sm" aria-hidden="true">arrow_back</span>
+            <span data-design-text-token="label-sm">VOLTAR PARA DOAÇÕES</span>
+          </a>
+        </div>
+
+        <div class="bg-surface-container border-2 border-outline rounded-md retro-card-shadow p-gutter-lg md:p-gutter-xl flex flex-col md:flex-row md:items-center justify-between gap-gutter-md">
+          <div class="flex flex-col gap-gutter-xs">
+            <div class="flex items-center gap-gutter-sm">
+              <span class="material-symbols-outlined text-headline-md" aria-hidden="true">policy</span>
+              <h1 class="font-headline text-headline-md uppercase" data-design-text-token="headline-md">TERMOS E POLÍTICA DE DOAÇÕES PIX</h1>
+            </div>
+            <p class="font-body text-body-md text-on-surface max-w-prose text-pretty" data-design-text-token="body-md">
+              Regras claras sobre o caráter voluntário das contribuições, destinação dos recursos e compromisso de transparência para o cuidado da Caramela.
+            </p>
+          </div>
+          <!-- COMPONENT: badge-numeric -->
+          <span data-component-id="badge-numeric" data-component-type="badge" data-component-variant="numeric" role="status" class="inline-flex items-center px-gutter-sm py-gutter-xs bg-accent-yellow text-on-accent-yellow border-2 border-outline rounded-sm font-label text-label-sm uppercase shrink-0 self-start md:self-center">
+            <span data-design-text-token="label-sm">VIGENTE • 2026</span>
+          </span>
+        </div>
+      </section>
+
+      <!-- Core Policy Grid -->
+      <section class="grid grid-cols-1 md:grid-cols-2 gap-gutter-lg items-stretch">
+
+        <article class="bg-surface border-2 border-outline rounded-md retro-card-shadow p-gutter-lg flex flex-col gap-gutter-sm h-full">
+          <header class="flex items-center justify-between border-b-2 border-outline pb-gutter-sm">
+            <h2 class="font-headline text-title-sm uppercase" data-design-text-token="title-sm">1. NATUREZA VOLUNTÁRIA</h2>
+            <span class="material-symbols-outlined text-body-md" aria-hidden="true">volunteer_activism</span>
+          </header>
+          <p class="font-body text-body-md text-on-surface text-pretty" data-design-text-token="body-md">
+            As contribuições feitas via Pix são doações estritamente voluntárias e irreversíveis. Por se tratar de transferência instantânea entre pessoas físicas, não há mecanismo automático de estorno após a confirmação no aplicativo do seu banco.
+          </p>
+        </article>
+
+        <article class="bg-surface border-2 border-outline rounded-md retro-card-shadow p-gutter-lg flex flex-col gap-gutter-sm h-full">
+          <header class="flex items-center justify-between border-b-2 border-outline pb-gutter-sm">
+            <h2 class="font-headline text-title-sm uppercase" data-design-text-token="title-sm">2. DESTINAÇÃO EXCLUSIVA</h2>
+            <span class="material-symbols-outlined text-body-md" aria-hidden="true">pets</span>
+          </header>
+          <p class="font-body text-body-md text-on-surface text-pretty" data-design-text-token="body-md">
+            Todo valor arrecadado é destinado exclusivamente aos cuidados veterinários, vacinas, vermífugos, alimentação de qualidade, itens de conforto e bem-estar do animal Caramela.
+          </p>
+        </article>
+
+        <article class="bg-surface border-2 border-outline rounded-md retro-card-shadow p-gutter-lg flex flex-col gap-gutter-sm h-full">
+          <header class="flex items-center justify-between border-b-2 border-outline pb-gutter-sm">
+            <h2 class="font-headline text-title-sm uppercase" data-design-text-token="title-sm">3. SEM CONTRAPARTIDA</h2>
+            <span class="material-symbols-outlined text-body-md" aria-hidden="true">block</span>
+          </header>
+          <p class="font-body text-body-md text-on-surface text-pretty" data-design-text-token="body-md">
+            Não há contrapartida financeira, comercial, sorteio, recompensa ou obrigação de entrega de produtos físicos ou digitais em troca da doação. Os valores sugeridos nos cards são apenas referências ilustrativas de custos.
+          </p>
+        </article>
+
+        <article class="bg-surface border-2 border-outline rounded-md retro-card-shadow p-gutter-lg flex flex-col gap-gutter-sm h-full">
+          <header class="flex items-center justify-between border-b-2 border-outline pb-gutter-sm">
+            <h2 class="font-headline text-title-sm uppercase" data-design-text-token="title-sm">4. PRESTAÇÃO DE CONTAS</h2>
+            <span class="material-symbols-outlined text-body-md" aria-hidden="true">receipt_long</span>
+          </header>
+          <p class="font-body text-body-md text-on-surface text-pretty" data-design-text-token="body-md">
+            O responsável pelo site se compromete a prestar contas do uso dos recursos por meio das atualizações publicadas no grupo do Telegram, compartilhando registros de compras de ração, consultas e cuidados com a Caramela.
+          </p>
+        </article>
+
+      </section>
+
+      <!-- Pix Key Verification & Privacy -->
+      <section class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-lg items-stretch border-t-2 border-outline pt-gutter-xl">
+
+        <article class="lg:col-span-7 bg-surface border-2 border-outline rounded-md retro-card-shadow p-gutter-lg flex flex-col justify-between gap-gutter-md h-full">
+          <div class="flex flex-col gap-gutter-sm">
+            <header class="border-b-2 border-outline pb-gutter-sm">
+              <h2 class="font-headline text-title-sm uppercase" data-design-text-token="title-sm">5. CHAVE PIX OFICIAL</h2>
+            </header>
+            <p class="font-body text-body-md text-on-surface text-pretty" data-design-text-token="body-md">
+              Utilizamos exclusivamente uma chave Pix aleatória dedicada a esta campanha. Confira sempre se o código abaixo corresponde exatamente ao exibido no seu aplicativo bancário antes de confirmar a transferência.
+            </p>
+          </div>
+
+          <div class="bg-surface-container border-2 border-outline rounded-md p-gutter-md flex flex-col sm:flex-row sm:items-center justify-between gap-gutter-md">
+            <div class="flex flex-col gap-gutter-xs">
+              <span class="font-label text-label-sm uppercase text-on-surface" data-design-text-token="label-sm">CHAVE PIX OFICIAL</span>
+              <code class="font-body text-body-sm select-all break-all tabular-nums" data-design-text-token="body-sm">37c7df39-63cf-4244-83e0-61554bf93135</code>
+            </div>
+            <button type="button" onclick="copyPixKey()" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-sm bg-accent-yellow text-on-accent-yellow border-2 border-outline rounded retro-btn-shadow font-label text-label-md uppercase tracking-wider hover:bg-accent-pink transition-colors duration-press shrink-0">
+              <span id="copy-pix-icon" class="material-symbols-outlined text-body-md" aria-hidden="true">content_copy</span>
+              <span id="copy-pix-label" data-design-text-token="label-md">COPIAR CHAVE</span>
+            </button>
+          </div>
+        </article>
+
+        <article class="lg:col-span-5 bg-surface border-2 border-outline rounded-md retro-card-shadow p-gutter-lg flex flex-col justify-between gap-gutter-md h-full">
+          <div class="flex flex-col gap-gutter-sm">
+            <header class="border-b-2 border-outline pb-gutter-sm">
+              <h2 class="font-headline text-title-sm uppercase" data-design-text-token="title-sm">6. PRIVACIDADE</h2>
+            </header>
+            <p class="font-body text-body-md text-on-surface text-pretty" data-design-text-token="body-md">
+              Este site não coleta dados pessoais, não exige cadastro e não armazena informações bancárias ou cookies de rastreamento. Os dados básicos exibidos pelo Pix no comprovante bancário permanecem restritos ao ambiente financeiro do responsável.
+            </p>
+          </div>
+          <div class="bg-surface-container border-2 border-outline rounded-sm px-gutter-sm py-gutter-xs flex items-center justify-between">
+            <span class="font-label text-label-sm uppercase text-on-surface" data-design-text-token="label-sm">SEM CADASTRO • SEM COOKIES</span>
+            <span class="material-symbols-outlined text-body-sm" aria-hidden="true">lock</span>
+          </div>
+        </article>
+
+      </section>
+
+    </main>
+
+    <!-- Retro Footer (matching page surface color) -->
+    <footer class="bg-surface text-on-surface border-t-2 border-outline mt-gutter-xl">
+      <div class="max-w-6xl mx-auto px-gutter-md md:px-gutter-lg py-gutter-xl flex flex-col md:flex-row items-start md:items-center justify-between gap-gutter-lg">
+        <div class="bg-surface text-on-surface border-2 border-outline rounded-md retro-card-shadow p-gutter-lg flex flex-col gap-gutter-xs max-w-lg">
+          <span class="font-headline text-title-sm uppercase" data-design-text-token="title-sm">CARAMELA // ADOtada</span>
+          <p class="font-body text-body-sm text-on-surface-muted break-all" data-design-text-token="body-sm">
+            PIX: 37c7df39-63cf-4244-83e0-61554bf93135
+          </p>
+        </div>
+        <div class="flex items-center gap-gutter-lg">
+          <img src="images/caramela-sentada.png" alt="Ilustração em pixel art da Caramela sentada" class="h-36 md:h-40 w-auto object-contain block shrink-0">
+          <div class="flex flex-col items-start md:items-end gap-gutter-xs">
+            <span class="font-label text-label-sm uppercase" data-design-text-token="label-sm">OBRIGADO POR AJUDAR</span>
+            <span class="font-body text-body-sm" data-design-text-token="body-sm">(C) 2026 CARAMELA&nbsp;</span>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+  <script>
+    function copyPixKey() {
+      var pixKey = "37c7df39-63cf-4244-83e0-61554bf93135";
+      var label = document.getElementById("copy-pix-label");
+      var icon = document.getElementById("copy-pix-icon");
+
+      function showCopied() {
+        if (label) label.textContent = "CHAVE COPIADA!";
+        if (icon) icon.textContent = "check";
+        setTimeout(function () {
+          if (label) label.textContent = "COPIAR CHAVE";
+          if (icon) icon.textContent = "content_copy";
+        }, 2500);
+      }
+
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(pixKey).then(showCopied).catch(function () {
+          fallbackCopy(pixKey);
+          showCopied();
+        });
+      } else {
+        fallbackCopy(pixKey);
+        showCopied();
+      }
+    }
+
+    function fallbackCopy(text) {
+      var ta = document.createElement("textarea");
+      ta.value = text;
+      ta.style.position = "fixed";
+      ta.style.opacity = "0";
+      document.body.appendChild(ta);
+      ta.focus();
+      ta.select();
+      try { document.execCommand("copy"); } catch (e) {}
+      document.body.removeChild(ta);
+    }
+  </script>
+
+</body>
+</html>

@@ -1,0 +1,571 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Caramela — Doação Retro</title>
+  <meta name="description" content="Ajude a Caramela com uma doação via Pix. Cada contribuição garante ração, vacinas e cuidado veterinário para a nova vida da Caramela.">
+  <meta property="og:title" content="Caramela — Doação Retro">
+  <meta property="og:description" content="Adoção responsável e apoio via Pix para ração, vacinas e cuidados veterinários da Caramela.">
+  <meta property="og:type" content="website">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' rx='2' fill='%23F3E9DC'/%3E%3Cpath fill='%235E3023' d='M3 5h2v2H3zm8 0h2v2h-2zM6 3h2v2H6zm2 0h2v2H8zM5 8h6v5H5z'/%3E%3C/svg%3E">
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#5E3023',
+        'on-primary': '#F3E9DC',
+        'surface': '#F3E9DC',
+        'surface-container': '#E9DAC6',
+        'on-surface': '#5E3023',
+        'on-surface-muted': '#895737',
+        'outline': '#5E3023',
+        'accent-pink': '#C08552',
+        'on-accent-pink': '#2D130C',
+        'accent-yellow': '#C08552',
+        'on-accent-yellow': '#2D130C',
+        'accent-blue': '#895737',
+        'on-accent-blue': '#F3E9DC',
+        'success': '#14532D',
+        'on-success': '#F3E9DC',
+        'success-container': '#DCFCE7',
+        'on-success-container': '#14532D',
+      },
+      borderRadius: {
+        'none': '0px',
+        'sm': '4px',
+        'DEFAULT': '6px',
+        'md': '8px',
+        'lg': '12px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Silkscreen"', 'sans-serif'],
+        'headline': ['"Silkscreen"', 'sans-serif'],
+        'title': ['"Silkscreen"', 'sans-serif'],
+        'body': ['"IBM Plex Mono"', 'sans-serif'],
+        'label': ['"IBM Plex Mono"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['40px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '32px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'title-sm': ['16px', { lineHeight: '22px', letterSpacing: '0.25px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-md': ['13px', { lineHeight: '16px', letterSpacing: '0.5px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.5px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '100ms',
+        'press': '80ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'press': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'press': 'linear',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;600;700&amp;family=Silkscreen:wght@400;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+  <style>
+    .retro-card-shadow { box-shadow: 4px 4px 0 #5E3023; }
+    .retro-btn-shadow { box-shadow: 3px 3px 0 #5E3023; }
+    .retro-btn-shadow:active:not(:disabled) { transform: translate(2px, 2px); box-shadow: 1px 1px 0 #5E3023; }
+    .retro-photo-grain {
+      filter: contrast(1.14) brightness(0.96) saturate(0.80) sepia(0.22) hue-rotate(-3deg);
+    }
+    .retro-photo-frame::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='g'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23g)' opacity='0.45'/%3E%3C/svg%3E");
+      background-size: 180px 180px;
+      mix-blend-mode: overlay;
+      box-shadow: inset 0 0 42px rgba(45, 19, 12, 0.36);
+    }
+    @keyframes marquee-scroll {
+      0% { transform: translateX(0%); }
+      100% { transform: translateX(-50%); }
+    }
+    .marquee-track {
+      display: flex;
+      width: max-content;
+      animation: marquee-scroll 26s linear infinite;
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .marquee-track { animation: none; }
+    }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body min-h-[1024px]" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+  <div class="min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- Top Navigation Header (shoppu.mochi.at style) -->
+    <header class="border-b-2 border-outline bg-surface sticky top-0 z-20">
+      <div class="max-w-6xl mx-auto px-gutter-md md:px-gutter-lg py-gutter-md flex flex-wrap items-center justify-between gap-gutter-md">
+        <a href="#topo" class="font-headline text-headline-md tracking-tight uppercase text-on-surface">
+          <span data-design-text-token="headline-md">CARAMELA DOAÇÃO (PIX)</span>
+        </a>
+        <nav aria-label="Navegação principal" class="flex flex-wrap items-center gap-gutter-md md:gap-gutter-lg">
+          <a href="termos.html" class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs bg-surface border-2 border-outline rounded-sm retro-btn-shadow font-label text-label-sm uppercase hover:bg-accent-yellow transition-colors duration-press">
+            <span data-design-text-token="label-sm">TERMOS PIX</span>
+          </a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="topo" class="flex-1 max-w-6xl w-full mx-auto px-gutter-md md:px-gutter-lg py-gutter-lg flex flex-col gap-gutter-xl">
+
+      <!-- Retro Banner with Pixel-Art Caramela -->
+      <section aria-label="Banner da campanha" class="bg-surface border-2 border-outline rounded-md retro-card-shadow px-gutter-lg py-gutter-md flex flex-col md:flex-row items-center justify-between gap-gutter-lg">
+        <div class="flex flex-col gap-gutter-xs text-center md:text-left">
+          <span class="font-label text-label-sm uppercase text-on-surface-muted" data-design-text-token="label-sm">ADOÇÃO RESPONSÁVEL // PIX DIRETO</span>
+          <h2 class="font-headline text-headline-md uppercase text-on-surface" data-design-text-token="headline-md">AJUDE A CARAMELA</h2>
+          <p class="font-body text-body-md text-on-surface-muted max-w-prose text-pretty" data-design-text-token="body-md">
+            Cada doação garante ração, vacinas e cuidado veterinário para a nova vida da Caramela.
+          </p>
+        </div>
+        <div class="shrink-0 flex items-center justify-center bg-surface">
+          <img src="images/caramela-banner.png" alt="Ilustração minimalista em pixel art da Caramela" class="h-32 md:h-36 w-auto object-contain block">
+        </div>
+      </section>
+
+      <!-- Hero Bento Grid -->
+      <section id="historia" class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-lg items-stretch">
+
+        <!-- Left: Caramela 90s Grainy Photo -->
+        <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="lg:col-span-5 bg-surface border-2 border-outline rounded-md retro-card-shadow p-gutter-md flex flex-col justify-between gap-gutter-md h-full">
+          <div class="relative border-2 border-outline rounded-sm overflow-hidden bg-surface-container retro-photo-frame">
+            <img src="images/caramela-sofa.jpg" alt="Caramela, cadela caramelo de patinhas brancas, descansando no sofá com seu cobertor bege em foto estilo anos 90" class="w-full h-80 md:h-96 object-cover retro-photo-grain block">
+          </div>
+
+          <div class="flex flex-col gap-gutter-xs">
+            <div class="flex items-center justify-between gap-gutter-sm">
+              <h1 class="font-headline text-headline-md uppercase" data-design-text-token="headline-md">
+                CARAMELA
+              </h1>
+              <!-- COMPONENT: badge-numeric -->
+              <span data-component-id="badge-numeric" data-component-type="badge" data-component-variant="numeric" role="status" class="inline-flex items-center px-gutter-sm py-gutter-xs bg-accent-yellow text-on-accent-yellow border-2 border-outline rounded-sm font-label text-label-sm uppercase shrink-0">
+                <span data-design-text-token="label-sm">ADOTADA</span>
+              </span>
+            </div>
+            <p class="font-body text-body-md text-on-surface-muted text-pretty" data-design-text-token="body-md">
+              Recém-adotada e já dona do sofá. Qualquer valor via Pix ajuda na adaptação, vacinas e ração.
+            </p>
+          </div>
+        </article>
+
+        <!-- Center: Pix QR Code + Copia e Cola -->
+        <article id="pix" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="lg:col-span-4 bg-surface border-2 border-outline rounded-md retro-card-shadow p-gutter-lg flex flex-col justify-between gap-gutter-md h-full">
+          <header class="flex items-center justify-between border-b-2 border-outline pb-gutter-sm">
+            <div>
+              <h2 class="font-headline text-title-sm uppercase" data-design-text-token="title-sm">DOAR VIA PIX</h2>
+              <p class="font-body text-body-sm text-on-surface-muted" data-design-text-token="body-sm">QR Code e Copia e Cola</p>
+            </div>
+            <span class="material-symbols-outlined text-headline-md" aria-hidden="true">qr_code_2</span>
+          </header>
+
+          <!-- Real Scannable QR Code SVG for 37c7df39-63cf-4244-83e0-61554bf93135 -->
+          <div class="flex flex-col items-center justify-center bg-surface-container border-2 border-outline rounded-md p-gutter-md gap-gutter-sm">
+            <div class="bg-surface p-gutter-sm border-2 border-outline rounded-sm">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 33 33" shape-rendering="crispEdges" class="w-44 h-44 block" role="img" aria-label="QR Code para a chave Pix 37c7df39-63cf-4244-83e0-61554bf93135">
+                <rect width="33" height="33" fill="#F3E9DC"></rect>
+                <path fill="#5E3023" d="M2,2h1v1h-1zM3,2h1v1h-1zM4,2h1v1h-1zM5,2h1v1h-1zM6,2h1v1h-1zM7,2h1v1h-1zM8,2h1v1h-1zM12,2h1v1h-1zM14,2h1v1h-1zM15,2h1v1h-1zM16,2h1v1h-1zM18,2h1v1h-1zM21,2h1v1h-1zM22,2h1v1h-1zM24,2h1v1h-1zM25,2h1v1h-1zM26,2h1v1h-1zM27,2h1v1h-1zM28,2h1v1h-1zM29,2h1v1h-1zM30,2h1v1h-1zM2,3h1v1h-1zM8,3h1v1h-1zM10,3h1v1h-1zM11,3h1v1h-1zM12,3h1v1h-1zM16,3h1v1h-1zM17,3h1v1h-1zM18,3h1v1h-1zM19,3h1v1h-1zM21,3h1v1h-1zM22,3h1v1h-1zM24,3h1v1h-1zM30,3h1v1h-1zM2,4h1v1h-1zM4,4h1v1h-1zM5,4h1v1h-1zM6,4h1v1h-1zM8,4h1v1h-1zM13,4h1v1h-1zM15,4h1v1h-1zM16,4h1v1h-1zM20,4h1v1h-1zM24,4h1v1h-1zM26,4h1v1h-1zM27,4h1v1h-1zM28,4h1v1h-1zM30,4h1v1h-1zM2,5h1v1h-1zM4,5h1v1h-1zM5,5h1v1h-1zM6,5h1v1h-1zM8,5h1v1h-1zM14,5h1v1h-1zM15,5h1v1h-1zM16,5h1v1h-1zM17,5h1v1h-1zM18,5h1v1h-1zM21,5h1v1h-1zM24,5h1v1h-1zM26,5h1v1h-1zM27,5h1v1h-1zM28,5h1v1h-1zM30,5h1v1h-1zM2,6h1v1h-1zM4,6h1v1h-1zM5,6h1v1h-1zM6,6h1v1h-1zM8,6h1v1h-1zM10,6h1v1h-1zM11,6h1v1h-1zM14,6h1v1h-1zM16,6h1v1h-1zM17,6h1v1h-1zM18,6h1v1h-1zM19,6h1v1h-1zM20,6h1v1h-1zM21,6h1v1h-1zM24,6h1v1h-1zM26,6h1v1h-1zM27,6h1v1h-1zM28,6h1v1h-1zM30,6h1v1h-1zM2,7h1v1h-1zM8,7h1v1h-1zM12,7h1v1h-1zM13,7h1v1h-1zM14,7h1v1h-1zM15,7h1v1h-1zM17,7h1v1h-1zM18,7h1v1h-1zM19,7h1v1h-1zM20,7h1v1h-1zM21,7h1v1h-1zM22,7h1v1h-1zM24,7h1v1h-1zM30,7h1v1h-1zM2,8h1v1h-1zM3,8h1v1h-1zM4,8h1v1h-1zM5,8h1v1h-1zM6,8h1v1h-1zM7,8h1v1h-1zM8,8h1v1h-1zM10,8h1v1h-1zM12,8h1v1h-1zM14,8h1v1h-1zM16,8h1v1h-1zM18,8h1v1h-1zM20,8h1v1h-1zM22,8h1v1h-1zM24,8h1v1h-1zM25,8h1v1h-1zM26,8h1v1h-1zM27,8h1v1h-1zM28,8h1v1h-1zM29,8h1v1h-1zM30,8h1v1h-1zM12,9h1v1h-1zM13,9h1v1h-1zM14,9h1v1h-1zM15,9h1v1h-1zM16,9h1v1h-1zM19,9h1v1h-1zM20,9h1v1h-1zM2,10h1v1h-1zM4,10h1v1h-1zM6,10h1v1h-1zM8,10h1v1h-1zM12,10h1v1h-1zM13,10h1v1h-1zM16,10h1v1h-1zM19,10h1v1h-1zM20,10h1v1h-1zM26,10h1v1h-1zM29,10h1v1h-1zM2,11h1v1h-1zM3,11h1v1h-1zM4,11h1v1h-1zM5,11h1v1h-1zM7,11h1v1h-1zM12,11h1v1h-1zM14,11h1v1h-1zM16,11h1v1h-1zM19,11h1v1h-1zM20,11h1v1h-1zM23,11h1v1h-1zM24,11h1v1h-1zM30,11h1v1h-1zM2,12h1v1h-1zM3,12h1v1h-1zM4,12h1v1h-1zM5,12h1v1h-1zM7,12h1v1h-1zM8,12h1v1h-1zM9,12h1v1h-1zM10,12h1v1h-1zM11,12h1v1h-1zM13,12h1v1h-1zM15,12h1v1h-1zM19,12h1v1h-1zM22,12h1v1h-1zM23,12h1v1h-1zM24,12h1v1h-1zM25,12h1v1h-1zM27,12h1v1h-1zM30,12h1v1h-1zM3,13h1v1h-1zM11,13h1v1h-1zM13,13h1v1h-1zM17,13h1v1h-1zM19,13h1v1h-1zM21,13h1v1h-1zM23,13h1v1h-1zM24,13h1v1h-1zM25,13h1v1h-1zM30,13h1v1h-1zM2,14h1v1h-1zM4,14h1v1h-1zM5,14h1v1h-1zM6,14h1v1h-1zM8,14h1v1h-1zM9,14h1v1h-1zM11,14h1v1h-1zM13,14h1v1h-1zM19,14h1v1h-1zM20,14h1v1h-1zM21,14h1v1h-1zM24,14h1v1h-1zM30,14h1v1h-1zM2,15h1v1h-1zM5,15h1v1h-1zM9,15h1v1h-1zM10,15h1v1h-1zM15,15h1v1h-1zM19,15h1v1h-1zM20,15h1v1h-1zM23,15h1v1h-1zM24,15h1v1h-1zM29,15h1v1h-1zM30,15h1v1h-1zM4,16h1v1h-1zM6,16h1v1h-1zM8,16h1v1h-1zM9,16h1v1h-1zM11,16h1v1h-1zM12,16h1v1h-1zM13,16h1v1h-1zM14,16h1v1h-1zM16,16h1v1h-1zM20,16h1v1h-1zM23,16h1v1h-1zM25,16h1v1h-1zM28,16h1v1h-1zM29,16h1v1h-1zM30,16h1v1h-1zM5,17h1v1h-1zM6,17h1v1h-1zM7,17h1v1h-1zM9,17h1v1h-1zM10,17h1v1h-1zM14,17h1v1h-1zM15,17h1v1h-1zM16,17h1v1h-1zM19,17h1v1h-1zM20,17h1v1h-1zM21,17h1v1h-1zM22,17h1v1h-1zM25,17h1v1h-1zM30,17h1v1h-1zM2,18h1v1h-1zM4,18h1v1h-1zM7,18h1v1h-1zM8,18h1v1h-1zM9,18h1v1h-1zM11,18h1v1h-1zM12,18h1v1h-1zM16,18h1v1h-1zM19,18h1v1h-1zM20,18h1v1h-1zM21,18h1v1h-1zM22,18h1v1h-1zM24,18h1v1h-1zM25,18h1v1h-1zM29,18h1v1h-1zM30,18h1v1h-1zM5,19h1v1h-1zM6,19h1v1h-1zM7,19h1v1h-1zM11,19h1v1h-1zM16,19h1v1h-1zM19,19h1v1h-1zM20,19h1v1h-1zM24,19h1v1h-1zM25,19h1v1h-1zM30,19h1v1h-1zM2,20h1v1h-1zM7,20h1v1h-1zM8,20h1v1h-1zM12,20h1v1h-1zM14,20h1v1h-1zM15,20h1v1h-1zM22,20h1v1h-1zM23,20h1v1h-1zM24,20h1v1h-1zM30,20h1v1h-1zM3,21h1v1h-1zM6,21h1v1h-1zM10,21h1v1h-1zM11,21h1v1h-1zM12,21h1v1h-1zM14,21h1v1h-1zM17,21h1v1h-1zM19,21h1v1h-1zM20,21h1v1h-1zM21,21h1v1h-1zM22,21h1v1h-1zM23,21h1v1h-1zM27,21h1v1h-1zM30,21h1v1h-1zM2,22h1v1h-1zM7,22h1v1h-1zM8,22h1v1h-1zM10,22h1v1h-1zM13,22h1v1h-1zM14,22h1v1h-1zM17,22h1v1h-1zM19,22h1v1h-1zM20,22h1v1h-1zM22,22h1v1h-1zM23,22h1v1h-1zM24,22h1v1h-1zM25,22h1v1h-1zM26,22h1v1h-1zM27,22h1v1h-1zM30,22h1v1h-1zM10,23h1v1h-1zM11,23h1v1h-1zM14,23h1v1h-1zM15,23h1v1h-1zM19,23h1v1h-1zM20,23h1v1h-1zM22,23h1v1h-1zM26,23h1v1h-1zM27,23h1v1h-1zM30,23h1v1h-1zM2,24h1v1h-1zM3,24h1v1h-1zM4,24h1v1h-1zM5,24h1v1h-1zM6,24h1v1h-1zM7,24h1v1h-1zM8,24h1v1h-1zM11,24h1v1h-1zM12,24h1v1h-1zM14,24h1v1h-1zM16,24h1v1h-1zM18,24h1v1h-1zM21,24h1v1h-1zM22,24h1v1h-1zM24,24h1v1h-1zM26,24h1v1h-1zM27,24h1v1h-1zM30,24h1v1h-1zM2,25h1v1h-1zM8,25h1v1h-1zM12,25h1v1h-1zM15,25h1v1h-1zM16,25h1v1h-1zM18,25h1v1h-1zM19,25h1v1h-1zM20,25h1v1h-1zM21,25h1v1h-1zM22,25h1v1h-1zM26,25h1v1h-1zM27,25h1v1h-1zM29,25h1v1h-1zM2,26h1v1h-1zM4,26h1v1h-1zM5,26h1v1h-1zM6,26h1v1h-1zM8,26h1v1h-1zM10,26h1v1h-1zM11,26h1v1h-1zM16,26h1v1h-1zM18,26h1v1h-1zM19,26h1v1h-1zM20,26h1v1h-1zM22,26h1v1h-1zM23,26h1v1h-1zM24,26h1v1h-1zM25,26h1v1h-1zM26,26h1v1h-1zM27,26h1v1h-1zM29,26h1v1h-1zM30,26h1v1h-1zM2,27h1v1h-1zM4,27h1v1h-1zM5,27h1v1h-1zM6,27h1v1h-1zM8,27h1v1h-1zM11,27h1v1h-1zM12,27h1v1h-1zM13,27h1v1h-1zM14,27h1v1h-1zM15,27h1v1h-1zM16,27h1v1h-1zM18,27h1v1h-1zM19,27h1v1h-1zM20,27h1v1h-1zM21,27h1v1h-1zM23,27h1v1h-1zM26,27h1v1h-1zM27,27h1v1h-1zM28,27h1v1h-1zM29,27h1v1h-1zM30,27h1v1h-1zM2,28h1v1h-1zM4,28h1v1h-1zM5,28h1v1h-1zM6,28h1v1h-1zM8,28h1v1h-1zM10,28h1v1h-1zM11,28h1v1h-1zM13,28h1v1h-1zM14,28h1v1h-1zM18,28h1v1h-1zM21,28h1v1h-1zM22,28h1v1h-1zM23,28h1v1h-1zM26,28h1v1h-1zM27,28h1v1h-1zM28,28h1v1h-1zM30,28h1v1h-1zM2,29h1v1h-1zM8,29h1v1h-1zM13,29h1v1h-1zM14,29h1v1h-1zM15,29h1v1h-1zM16,29h1v1h-1zM19,29h1v1h-1zM22,29h1v1h-1zM23,29h1v1h-1zM27,29h1v1h-1zM29,29h1v1h-1zM2,30h1v1h-1zM3,30h1v1h-1zM4,30h1v1h-1zM5,30h1v1h-1zM6,30h1v1h-1zM7,30h1v1h-1zM8,30h1v1h-1zM10,30h1v1h-1zM11,30h1v1h-1zM13,30h1v1h-1zM15,30h1v1h-1zM18,30h1v1h-1zM19,30h1v1h-1zM22,30h1v1h-1zM25,30h1v1h-1zM29,30h1v1h-1zM30,30h1v1h-1z"></path>
+              </svg>
+            </div>
+            <span class="font-label text-label-sm uppercase text-on-surface" data-design-text-token="label-sm">
+              ESCANEIE NO APP DO BANCO
+            </span>
+          </div>
+
+          <!-- Pix Key Box -->
+          <div class="flex flex-col gap-gutter-xs">
+            <span class="font-label text-label-sm uppercase text-on-surface-muted" data-design-text-token="label-sm">
+              CHAVE PIX (ALEATÓRIA)
+            </span>
+            <div class="bg-surface-container border-2 border-outline rounded-sm p-gutter-sm flex items-center justify-between gap-gutter-sm">
+              <code id="pix-key-text" class="font-body text-body-sm select-all break-all tabular-nums" data-design-text-token="body-sm">37c7df39-63cf-4244-83e0-61554bf93135</code>
+            </div>
+          </div>
+
+          <!-- Copy Button + Status Feedback -->
+          <footer class="flex flex-col gap-gutter-sm">
+            <!-- COMPONENT: button-with-icon -->
+            <button id="copy-pix-btn" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" type="button" onclick="copyPixKey()" class="w-full inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-sm bg-accent-yellow text-on-accent-yellow border-2 border-outline rounded retro-btn-shadow font-label text-label-md uppercase tracking-wider hover:bg-accent-pink transition-colors duration-press">
+              <span id="copy-pix-icon" class="material-symbols-outlined text-body-md" aria-hidden="true">content_copy</span>
+              <span id="copy-pix-label" data-design-text-token="label-md">COPIA E COLA PIX</span>
+            </button>
+
+            <div id="copy-feedback" class="hidden items-center justify-center gap-gutter-xs bg-success-container text-on-success-container border-2 border-outline rounded-sm px-gutter-sm py-gutter-xs" role="status" aria-live="polite">
+              <span class="material-symbols-outlined text-body-sm" aria-hidden="true">check_circle</span>
+              <span class="font-label text-label-sm uppercase" data-design-text-token="label-sm">CHAVE COPIADA!</span>
+            </div>
+          </footer>
+        </article>
+
+        <!-- Right: Transparency & Legal Notice -->
+        <aside class="lg:col-span-3 bg-surface border-2 border-outline rounded-md retro-card-shadow p-gutter-lg flex flex-col justify-between gap-gutter-md h-full">
+          <div class="flex flex-col gap-gutter-sm">
+            <div class="flex items-center justify-between border-b-2 border-outline pb-gutter-sm">
+              <h2 class="font-headline text-title-sm uppercase" data-design-text-token="title-sm">TRANSPARÊNCIA</h2>
+              <span class="material-symbols-outlined text-body-md" aria-hidden="true">verified_user</span>
+            </div>
+            <p class="font-body text-body-sm text-on-surface text-pretty" data-design-text-token="body-sm">
+              As contribuições feitas via Pix são doações voluntárias e irreversíveis, destinadas exclusivamente aos cuidados veterinários, alimentação e bem-estar do animal Caramela. Não há contrapartida financeira, comercial ou obrigação de entrega de produtos. O responsável pelo site se compromete a prestar contas do uso dos recursos por meio das atualizações publicadas no grupo do Telegram.
+            </p>
+          </div>
+          <div class="flex flex-col gap-gutter-sm">
+            <div class="bg-surface-container border-2 border-outline rounded-sm p-gutter-sm flex flex-col gap-gutter-xs">
+              <div class="flex items-center justify-between gap-gutter-xs">
+                <span class="font-headline text-label-sm uppercase text-on-surface" data-design-text-token="label-sm">grupo NO TELEGRAM</span>
+                <span class="material-symbols-outlined text-body-sm text-on-surface" aria-hidden="true">send</span>
+              </div>
+              <p class="font-body text-body-sm text-on-surface text-pretty" data-design-text-token="body-sm">
+                Fotos, vídeos, atualizações e prestação de contas para doadores (@CaramelaDog).
+              </p>
+              <a href="https://t.me/CaramelaDog" target="_blank" rel="noopener noreferrer" class="w-full inline-flex items-center justify-center gap-gutter-xs px-gutter-sm py-gutter-xs bg-accent-yellow text-on-accent-yellow border-2 border-outline rounded-sm retro-btn-shadow font-label text-label-sm hover:bg-accent-pink transition-colors duration-press">
+                <span data-design-text-token="label-sm">t.me/CaramelaDog</span>
+                <span class="material-symbols-outlined text-body-sm" aria-hidden="true">open_in_new</span>
+              </a>
+            </div>
+          </div>
+        </aside>
+
+      </section>
+
+      <!-- Minimalist Needs Grid (shoppu.mochi.at product grid rhythm) -->
+      <section id="apoio" class="flex flex-col gap-gutter-lg border-t-2 border-outline pt-gutter-xl">
+        <div class="flex flex-wrap items-baseline justify-between gap-gutter-sm">
+          <div class="flex items-center gap-gutter-sm">
+            <span class="material-symbols-outlined text-headline-md" aria-hidden="true">inventory_2</span>
+            <h2 class="font-headline text-headline-md uppercase" data-design-text-token="headline-md">PARA A CARAMELA</h2>
+          </div>
+          <span class="font-label text-label-sm uppercase text-on-surface-muted" data-design-text-token="label-sm">
+            ONDE SUA DOAÇÃO AJUDA
+          </span>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-lg items-stretch">
+          <article class="bg-surface border-2 border-outline rounded-md retro-card-shadow p-gutter-lg flex flex-col justify-between gap-gutter-md h-full">
+            <div class="flex flex-col gap-gutter-sm">
+              <div class="w-10 h-10 bg-accent-yellow border-2 border-outline rounded-sm flex items-center justify-center">
+                <span class="material-symbols-outlined text-body-md" aria-hidden="true">rice_bowl</span>
+              </div>
+              <h3 class="font-headline text-title-sm uppercase" data-design-text-token="title-sm">RAÇÃO &amp; PETISCOS</h3>
+              <p class="font-body text-body-sm text-on-surface-muted text-pretty" data-design-text-token="body-sm">
+                Alimentação diária de qualidade para manter o pelo brilhante e a energia em dia.
+              </p>
+            </div>
+            <div class="border-t-2 border-outline pt-gutter-sm flex items-center justify-between">
+              <span class="font-label text-label-md tabular-nums" data-design-text-token="label-md">R$ 25,00</span>
+              <button type="button" onclick="copyPixKey()" class="px-gutter-md py-gutter-xs bg-surface border-2 border-outline rounded-sm font-label text-label-sm uppercase hover:bg-accent-yellow">
+                <span data-design-text-token="label-sm">DOAR</span>
+              </button>
+            </div>
+          </article>
+
+          <article class="bg-surface border-2 border-outline rounded-md retro-card-shadow p-gutter-lg flex flex-col justify-between gap-gutter-md h-full">
+            <div class="flex flex-col gap-gutter-sm">
+              <div class="w-10 h-10 bg-accent-pink border-2 border-outline rounded-sm flex items-center justify-center">
+                <span class="material-symbols-outlined text-body-md" aria-hidden="true">vaccines</span>
+              </div>
+              <h3 class="font-headline text-title-sm uppercase" data-design-text-token="title-sm">VACINAS &amp; VET</h3>
+              <p class="font-body text-body-sm text-on-surface-muted text-pretty" data-design-text-token="body-sm">
+                Consultas de rotina, vermífugo e carteira de vacinação completa pós-adoção.
+              </p>
+            </div>
+            <div class="border-t-2 border-outline pt-gutter-sm flex items-center justify-between">
+              <span class="font-label text-label-md tabular-nums" data-design-text-token="label-md">R$ 50,00</span>
+              <button type="button" onclick="copyPixKey()" class="px-gutter-md py-gutter-xs bg-surface border-2 border-outline rounded-sm font-label text-label-sm uppercase hover:bg-accent-yellow">
+                <span data-design-text-token="label-sm">DOAR</span>
+              </button>
+            </div>
+          </article>
+
+          <article class="bg-surface border-2 border-outline rounded-md retro-card-shadow p-gutter-lg flex flex-col justify-between gap-gutter-md h-full">
+            <div class="flex flex-col gap-gutter-sm">
+              <div class="w-10 h-10 bg-accent-blue border-2 border-outline rounded-sm flex items-center justify-center">
+                <span class="material-symbols-outlined text-body-md" aria-hidden="true">bed</span>
+              </div>
+              <h3 class="font-headline text-title-sm uppercase" data-design-text-token="title-sm">CONFORTO &amp; LAR</h3>
+              <p class="font-body text-body-sm text-on-surface-muted text-pretty" data-design-text-token="body-sm">
+                Cobertores novos, coleira com plaquinha e brinquedos para tardes no sofá.
+              </p>
+            </div>
+            <div class="border-t-2 border-outline pt-gutter-sm flex items-center justify-between">
+              <span class="font-label text-label-md tabular-nums" data-design-text-token="label-md">LIVRE</span>
+              <button type="button" onclick="copyPixKey()" class="px-gutter-md py-gutter-xs bg-surface border-2 border-outline rounded-sm font-label text-label-sm uppercase hover:bg-accent-yellow">
+                <span data-design-text-token="label-sm">DOAR</span>
+              </button>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- Conheça a Caramela -->
+      <section id="conheca" class="flex flex-col gap-gutter-lg border-t-2 border-outline pt-gutter-xl">
+        <div class="flex flex-wrap items-baseline justify-between gap-gutter-sm">
+          <div class="flex items-center gap-gutter-sm">
+            <span class="material-symbols-outlined text-headline-md" aria-hidden="true">pets</span>
+            <h2 class="font-headline text-headline-md uppercase" data-design-text-token="headline-md">CONHEÇA A CARAMELA</h2>
+          </div>
+          <span class="font-label text-label-sm uppercase text-on-surface-muted" data-design-text-token="label-sm">
+            HISTÓRIA DE ADOÇÃO
+          </span>
+        </div>
+
+        <article class="bg-surface border-2 border-outline rounded-md retro-card-shadow p-gutter-lg md:p-gutter-xl grid grid-cols-1 lg:grid-cols-12 gap-gutter-lg items-center">
+          <div class="lg:col-span-7 flex flex-col gap-gutter-md">
+            <p class="font-body text-body-md text-on-surface max-w-prose text-pretty" data-design-text-token="body-md">
+              A Caramela já passou por muita coisa na vida. Ela foi abandonada ainda filhote, teve a sorte de encontrar uma família que a acolheu, mas o destino pregou uma peça: a família precisou se mudar e não pôde levá-la junto. De repente, ela se viu disponível para adoção novamente, sem entender o que estava acontecendo.
+            </p>
+            <p class="font-body text-body-md text-on-surface max-w-prose text-pretty" data-design-text-token="body-md">
+              Foi aí que eu entrei na história. Não consegui simplesmente passar reto e fingir que não vi. Adotei a Caramela porque acredito que todo animal merece uma segunda chance — e uma terceira, e quantas forem necessárias.
+            </p>
+            <p class="font-body text-body-md text-on-surface max-w-prose text-pretty" data-design-text-token="body-md">
+              Hoje ela está sob meus cuidados, mas a responsabilidade não é pequena. Ração de qualidade, vacinas em dia, consultas veterinárias, vermífugos, imprevistos de saúde... tudo isso tem um custo, e eu quero oferecer a ela a vida tranquila que ela sempre mereceu.
+            </p>
+          </div>
+          <div class="lg:col-span-5 flex items-center justify-center">
+            <img src="images/caramela-osso.png" alt="Ilustração em pixel art da Caramela deitada com um osso" class="w-full max-w-sm h-auto object-contain" style="image-rendering: pixelated;">
+          </div>
+        </article>
+      </section>
+
+      <!-- Por que animais de estimação fazem tão bem? -->
+      <section class="flex flex-col gap-gutter-lg border-t-2 border-outline pt-gutter-xl">
+        <div class="flex flex-wrap items-baseline justify-between gap-gutter-sm">
+          <div class="flex items-center gap-gutter-sm">
+            <span class="material-symbols-outlined text-headline-md" aria-hidden="true">favorite</span>
+            <h2 class="font-headline text-headline-md uppercase" data-design-text-token="headline-md">POR QUE ANIMAIS FAZEM TÃO BEM?</h2>
+          </div>
+          <span class="font-label text-label-sm uppercase text-on-surface-muted" data-design-text-token="label-sm">
+            CIÊNCIA &amp; AFETO
+          </span>
+        </div>
+
+        <p class="font-body text-body-md text-on-surface-muted max-w-prose text-pretty" data-design-text-token="body-md">
+          A ciência já comprovou o que quem tem um pet em casa sabe de coração:
+        </p>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-md items-stretch">
+          <article class="bg-surface border-2 border-outline rounded-md p-gutter-md flex items-start gap-gutter-md h-full">
+            <div class="w-10 h-10 bg-accent-yellow border-2 border-outline rounded-sm flex items-center justify-center shrink-0">
+              <span class="material-symbols-outlined text-body-md text-on-accent-yellow" aria-hidden="true">spa</span>
+            </div>
+            <div class="flex flex-col gap-gutter-xs">
+              <h3 class="font-headline text-title-sm uppercase" data-design-text-token="title-sm">REDUZEM ESTRESSE E ANSIEDADE</h3>
+              <p class="font-body text-body-sm text-on-surface-muted text-pretty" data-design-text-token="body-sm">
+                Acariciar um cachorro libera ocitocina, o “hormônio do amor”, e diminui os níveis de cortisol.
+              </p>
+            </div>
+          </article>
+
+          <article class="bg-surface border-2 border-outline rounded-md p-gutter-md flex items-start gap-gutter-md h-full">
+            <div class="w-10 h-10 bg-accent-blue border-2 border-outline rounded-sm flex items-center justify-center shrink-0">
+              <span class="material-symbols-outlined text-body-md text-on-accent-blue" aria-hidden="true">group</span>
+            </div>
+            <div class="flex flex-col gap-gutter-xs">
+              <h3 class="font-headline text-title-sm uppercase" data-design-text-token="title-sm">COMBATEM A SOLIDÃO</h3>
+              <p class="font-body text-body-sm text-on-surface-muted text-pretty" data-design-text-token="body-sm">
+                Especialmente para quem mora sozinho, um animal em casa transforma o silêncio em companhia.
+              </p>
+            </div>
+          </article>
+
+          <article class="bg-surface border-2 border-outline rounded-md p-gutter-md flex items-start gap-gutter-md h-full">
+            <div class="w-10 h-10 bg-accent-yellow border-2 border-outline rounded-sm flex items-center justify-center shrink-0">
+              <span class="material-symbols-outlined text-body-md text-on-accent-yellow" aria-hidden="true">directions_walk</span>
+            </div>
+            <div class="flex flex-col gap-gutter-xs">
+              <h3 class="font-headline text-title-sm uppercase" data-design-text-token="title-sm">INCENTIVAM ROTINA E MOVIMENTO</h3>
+              <p class="font-body text-body-sm text-on-surface-muted text-pretty" data-design-text-token="body-sm">
+                Passeios diários, horários de refeição e brincadeiras criam disciplina e mantêm o corpo ativo.
+              </p>
+            </div>
+          </article>
+
+          <article class="bg-surface border-2 border-outline rounded-md p-gutter-md flex items-start gap-gutter-md h-full">
+            <div class="w-10 h-10 bg-accent-blue border-2 border-outline rounded-sm flex items-center justify-center shrink-0">
+              <span class="material-symbols-outlined text-body-md text-on-accent-blue" aria-hidden="true">monitor_heart</span>
+            </div>
+            <div class="flex flex-col gap-gutter-xs">
+              <h3 class="font-headline text-title-sm uppercase" data-design-text-token="title-sm">MELHORAM A SAÚDE CARDIOVASCULAR</h3>
+              <p class="font-body text-body-sm text-on-surface-muted text-pretty" data-design-text-token="body-sm">
+                Estudos mostram que donos de pets têm pressão arterial mais baixa e menor risco de doenças do coração.
+              </p>
+            </div>
+          </article>
+
+          <article class="md:col-span-2 bg-surface border-2 border-outline rounded-md p-gutter-md flex items-start gap-gutter-md">
+            <div class="w-10 h-10 bg-accent-yellow border-2 border-outline rounded-sm flex items-center justify-center shrink-0">
+              <span class="material-symbols-outlined text-body-md text-on-accent-yellow" aria-hidden="true">volunteer_activism</span>
+            </div>
+            <div class="flex flex-col gap-gutter-xs">
+              <h3 class="font-headline text-title-sm uppercase" data-design-text-token="title-sm">ENSINAM EMPATIA E RESPONSABILIDADE</h3>
+              <p class="font-body text-body-sm text-on-surface-muted text-pretty" data-design-text-token="body-sm">
+                Cuidar de outro ser vivo nos torna pessoas mais pacientes, atentas e generosas.
+              </p>
+            </div>
+          </article>
+        </div>
+
+        <div class="bg-surface-container border-2 border-outline rounded-md p-gutter-lg">
+          <p class="font-body text-body-md text-on-surface max-w-prose text-pretty" data-design-text-token="body-md">
+            Um animal de estimação não é um acessório. É um membro da família que, mesmo sem palavras, nos ensina diariamente sobre amor incondicional.
+          </p>
+        </div>
+      </section>
+
+      <!-- Adotar é um ato de coragem & Nossa responsabilidade -->
+      <section class="grid grid-cols-1 lg:grid-cols-2 gap-gutter-lg items-stretch border-t-2 border-outline pt-gutter-xl">
+        <article class="bg-surface border-2 border-outline rounded-md retro-card-shadow p-gutter-lg flex flex-col gap-gutter-md h-full">
+          <header class="border-b-2 border-outline pb-gutter-sm">
+            <h2 class="font-headline text-title-sm uppercase" data-design-text-token="title-sm">ADOTAR É UM ATO DE CORAGEM (E DE AMOR)</h2>
+          </header>
+          <p class="font-body text-body-md text-on-surface text-pretty" data-design-text-token="body-md">
+            Nos abrigos e nas ruas do Brasil, existem milhões de animais esperando por uma chance. A Caramela é apenas um rosto entre tantos. Quando você adota, você não está apenas salvando um animal — está dizendo “não” à indústria da compra e venda de pets e “sim” a uma vida que importa.
+          </p>
+          <p class="font-body text-body-md text-on-surface text-pretty" data-design-text-token="body-md">
+            Adotar também é um posicionamento ético: é reconhecer que nenhum ser vivo deveria ser tratado como mercadoria. Cada cachorro, gato, coelho ou pássaro que ganha um lar é uma história reescrita com carinho.
+          </p>
+        </article>
+
+        <article class="bg-surface border-2 border-outline rounded-md retro-card-shadow p-gutter-lg flex flex-col gap-gutter-md h-full">
+          <header class="border-b-2 border-outline pb-gutter-sm">
+            <h2 class="font-headline text-title-sm uppercase" data-design-text-token="title-sm">NOSSA RESPONSABILIDADE COM OS ANIMAIS DOMESTICADOS</h2>
+          </header>
+          <p class="font-body text-body-md text-on-surface text-pretty" data-design-text-token="body-md">
+            Precisamos ser honestos sobre uma coisa: os animais domesticados dependem inteiramente de nós.
+          </p>
+          <p class="font-body text-body-md text-on-surface text-pretty" data-design-text-token="body-md">
+            Ao longo de milhares de anos, o ser humano retirou esses animais da natureza, moldou suas características e os tornou dependentes do nosso cuidado. Um cachorro de rua não escolheu viver na rua. Um gato abandonado não decidiu ser descartado. Eles estão nessa situação porque, em algum momento, a responsabilidade humana falhou.
+          </p>
+          <p class="font-body text-body-md text-on-surface text-pretty" data-design-text-token="body-md">
+            Domesticar um animal é firmar um contrato silencioso: eu cuido de você, em troca da sua companhia. Quebrar esse contrato é covardia. Honrá-lo é o mínimo que devemos como seres conscientes.
+          </p>
+          <p class="font-body text-body-md text-on-surface text-pretty" data-design-text-token="body-md">
+            Cuidar da Caramela é a minha forma de honrar esse contrato. E é por isso que qualquer ajuda faz diferença.
+          </p>
+        </article>
+      </section>
+
+      <!-- Como você pode ajudar -->
+      <section class="flex flex-col gap-gutter-lg border-t-2 border-outline pt-gutter-xl">
+        <article class="bg-surface-container border-2 border-outline rounded-md retro-card-shadow p-gutter-lg md:p-gutter-xl flex flex-col gap-gutter-md">
+          <div class="flex flex-wrap items-center justify-between gap-gutter-sm border-b-2 border-outline pb-gutter-sm">
+            <h2 class="font-headline text-headline-md uppercase" data-design-text-token="headline-md">COMO VOCÊ PODE AJUDAR</h2>
+            <span class="material-symbols-outlined text-headline-md" aria-hidden="true">pets</span>
+          </div>
+          <p class="font-body text-body-md text-on-surface max-w-prose text-pretty" data-design-text-token="body-md">
+            Se a história da Caramela tocou você, saiba que qualquer contribuição faz diferença. Não existe valor pequeno quando o objetivo é garantir ração, vacinas e atendimento veterinário para quem não pode pedir por conta própria.
+          </p>
+          <div class="bg-surface border-2 border-outline rounded-md p-gutter-md flex flex-col sm:flex-row sm:items-center justify-between gap-gutter-md">
+            <div class="flex flex-col gap-gutter-xs">
+              <span class="font-label text-label-sm uppercase text-on-surface-muted" data-design-text-token="label-sm">CHAVE PIX (ALEATÓRIA)</span>
+              <code class="font-body text-body-sm select-all break-all tabular-nums" data-design-text-token="body-sm">37c7df39-63cf-4244-83e0-61554bf93135</code>
+            </div>
+            <button type="button" onclick="copyPixKey()" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-sm bg-accent-yellow text-on-accent-yellow border-2 border-outline rounded retro-btn-shadow font-label text-label-md uppercase tracking-wider hover:bg-accent-pink transition-colors duration-press shrink-0">
+              <span class="material-symbols-outlined text-body-md" aria-hidden="true">content_copy</span>
+              <span data-design-text-token="label-md">COPIAR CHAVE</span>
+            </button>
+          </div>
+          <p class="font-body text-body-md text-on-surface max-w-prose text-pretty" data-design-text-token="body-md">
+            Obrigado por chegar até aqui. Se não puder doar, compartilhar este site já é uma ajuda enorme.
+          </p>
+        </article>
+      </section>
+
+    </main>
+
+    <!-- Retro Footer (matching page surface color) -->
+    <footer class="bg-surface text-on-surface border-t-2 border-outline mt-gutter-xl">
+      <div class="max-w-6xl mx-auto px-gutter-md md:px-gutter-lg py-gutter-xl flex flex-col md:flex-row items-start md:items-center justify-between gap-gutter-lg">
+        <div class="bg-surface text-on-surface border-2 border-outline rounded-md retro-card-shadow p-gutter-lg flex flex-col gap-gutter-xs max-w-lg">
+          <span class="font-headline text-title-sm uppercase" data-design-text-token="title-sm">CARAMELA // ADOtada</span>
+          <p class="font-body text-body-sm text-on-surface-muted break-all" data-design-text-token="body-sm">
+            PIX: 37c7df39-63cf-4244-83e0-61554bf93135
+          </p>
+        </div>
+        <div class="flex items-center gap-gutter-lg">
+          <img src="images/caramela-sentada.png" alt="Ilustração em pixel art da Caramela sentada" class="h-36 md:h-40 w-auto object-contain block shrink-0">
+          <div class="flex flex-col items-start md:items-end gap-gutter-xs">
+            <span class="font-label text-label-sm uppercase" data-design-text-token="label-sm">OBRIGADO POR AJUDAR</span>
+            <span class="font-body text-body-sm" data-design-text-token="body-sm">(C) 2026 CARAMELA&nbsp;</span>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+  <script>
+    function copyPixKey() {
+      var pixKey = "37c7df39-63cf-4244-83e0-61554bf93135";
+      var feedback = document.getElementById("copy-feedback");
+      var label = document.getElementById("copy-pix-label");
+      var icon = document.getElementById("copy-pix-icon");
+
+      function showCopied() {
+        if (feedback) {
+          feedback.classList.remove("hidden");
+          feedback.classList.add("flex");
+        }
+        if (label) label.textContent = "CHAVE COPIADA!";
+        if (icon) icon.textContent = "check";
+        setTimeout(function () {
+          if (label) label.textContent = "COPIA E COLA PIX";
+          if (icon) icon.textContent = "content_copy";
+        }, 2500);
+      }
+
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(pixKey).then(showCopied).catch(function () {
+          fallbackCopy(pixKey);
+          showCopied();
+        });
+      } else {
+        fallbackCopy(pixKey);
+        showCopied();
+      }
+    }
+
+    function fallbackCopy(text) {
+      var ta = document.createElement("textarea");
+      ta.value = text;
+      ta.style.position = "fixed";
+      ta.style.opacity = "0";
+      document.body.appendChild(ta);
+      ta.focus();
+      ta.select();
+      try { document.execCommand("copy"); } catch (e) {}
+      document.body.removeChild(ta);
+    }
+  </script>
+
+</body>
+</html>
