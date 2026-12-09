@@ -283,9 +283,10 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
             </div>
             <div class="border-t-2 border-outline pt-gutter-sm flex items-center justify-between">
               <span class="font-label text-label-md tabular-nums" data-design-text-token="label-md">R$ 25,00</span>
-              <button type="button" onclick="copyPixKey()" class="px-gutter-md py-gutter-xs bg-surface border-2 border-outline rounded-sm font-label text-label-sm uppercase hover:bg-accent-yellow">
-                <span data-design-text-token="label-sm">DOAR</span>
-              </button>
+             <button onclick="copyPixKey(this)" data-valor="25" data-default-label="DOAR R$ 25,00" class="...">
+  <span data-copy-icon class="material-symbols-outlined">content_copy</span>
+  <span data-copy-label>DOAR R$ 25,00</span>
+</button>
             </div>
           </article>
 
@@ -301,9 +302,10 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
             </div>
             <div class="border-t-2 border-outline pt-gutter-sm flex items-center justify-between">
               <span class="font-label text-label-md tabular-nums" data-design-text-token="label-md">R$ 50,00</span>
-              <button type="button" onclick="copyPixKey()" class="px-gutter-md py-gutter-xs bg-surface border-2 border-outline rounded-sm font-label text-label-sm uppercase hover:bg-accent-yellow">
-                <span data-design-text-token="label-sm">DOAR</span>
-              </button>
+              <button onclick="copyPixKey(this)" data-valor="50" data-default-label="DOAR R$ 50,00" class="...">
+  <span data-copy-icon class="material-symbols-outlined">content_copy</span>
+  <span data-copy-label>DOAR R$ 50,00</span>
+</button>
             </div>
           </article>
 
