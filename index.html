@@ -569,6 +569,53 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
       document.body.removeChild(ta);
     }
   </script>
+<script>
+  // === Códigos BR Code Pix válidos (com CRC16 correto) ===
+  const PIX_PAYLOADS = {
+    "25": "00020126580014br.gov.bcb.pix013637c7df39-63cf-4244-83e0-61554bf93135520400005303986540525.005802BR5908CARAMELA6007ATIBAIA62070503***63041EE1",
+    "50": "00020126580014br.gov.bcb.pix013637c7df39-63cf-4244-83e0-61554bf93135520400005303986540550.005802BR5908CARAMELA6007ATIBAIA62070503***63046DB8",
+    "LIVRE": "00020126580014br.gov.bcb.pix013637c7df39-63cf-4244-83e0-61554bf931355204000053039865802BR5908CARAMELA6007ATIBAIA62070503***6304C6D7"
+  };
 
+  function copyPixKey(btn) {
+    var valor = btn.dataset.valor || "LIVRE";
+    var pixPayload = PIX_PAYLOADS[valor];
+
+    var label = btn.querySelector("[data-copy-label]");
+    var icon  = btn.querySelector("[data-copy-icon]");
+
+    function done(ok) {
+      if (label) label.textContent = ok ? "COPIADO!" : "ERRO";
+      if (icon)  icon.textContent  = ok ? "check" : "error";
+
+      setTimeout(function () {
+        if (label) label.textContent = btn.dataset.defaultLabel;
+        if (icon)  icon.textContent  = "content_copy";
+      }, 2500);
+    }
+
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(pixPayload)
+        .then(function () { done(true); })
+        .catch(function () { done(fallbackCopy(pixPayload)); });
+    } else {
+      done(fallbackCopy(pixPayload));
+    }
+  }
+
+  function fallbackCopy(text) {
+    var ta = document.createElement("textarea");
+    ta.value = text;
+    ta.style.position = "fixed";
+    ta.style.opacity = "0";
+    document.body.appendChild(ta);
+    ta.focus();
+    ta.select();
+    var ok = false;
+    try { ok = document.execCommand("copy"); } catch (e) { ok = false; }
+    document.body.removeChild(ta);
+    return ok;
+  }
+</script>
 </body>
 </html>
