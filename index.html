@@ -216,10 +216,10 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
           <!-- Copy Button + Status Feedback -->
           <footer class="flex flex-col gap-gutter-sm">
             <!-- COMPONENT: button-with-icon -->
-            <button id="copy-pix-btn" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" type="button" onclick="copyPixKey()" class="w-full inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-sm bg-accent-yellow text-on-accent-yellow border-2 border-outline rounded retro-btn-shadow font-label text-label-md uppercase tracking-wider hover:bg-accent-pink transition-colors duration-press">
-              <span id="copy-pix-icon" class="material-symbols-outlined text-body-md" aria-hidden="true">content_copy</span>
-              <span id="copy-pix-label" data-design-text-token="label-md">COPIA E COLA PIX</span>
-            </button>
+           <button id="copy-pix-btn" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" type="button" onclick="copyPixKey(this)" data-valor="LIVRE" data-default-label="COPIA E COLA PIX" class="w-full inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-sm bg-accent-yellow text-on-accent-yellow border-2 border-outline rounded retro-btn-shadow font-label text-label-md uppercase tracking-wider hover:bg-accent-pink transition-colors duration-press">
+  <span data-copy-icon class="material-symbols-outlined text-body-md" aria-hidden="true">content_copy</span>
+  <span data-copy-label data-design-text-token="label-md">COPIA E COLA PIX</span>
+</button>
 
             <div id="copy-feedback" class="hidden items-center justify-center gap-gutter-xs bg-success-container text-on-success-container border-2 border-outline rounded-sm px-gutter-sm py-gutter-xs" role="status" aria-live="polite">
               <span class="material-symbols-outlined text-body-sm" aria-hidden="true">check_circle</span>
