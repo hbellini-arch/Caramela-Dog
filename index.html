@@ -498,10 +498,10 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
               <span class="font-label text-label-sm uppercase text-on-surface-muted" data-design-text-token="label-sm">CHAVE PIX (ALEATÓRIA)</span>
               <code class="font-body text-body-sm select-all break-all tabular-nums" data-design-text-token="body-sm">37c7df39-63cf-4244-83e0-61554bf93135</code>
             </div>
-            <button type="button" onclick="copyPixKey()" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-sm bg-accent-yellow text-on-accent-yellow border-2 border-outline rounded retro-btn-shadow font-label text-label-md uppercase tracking-wider hover:bg-accent-pink transition-colors duration-press shrink-0">
-              <span class="material-symbols-outlined text-body-md" aria-hidden="true">content_copy</span>
-              <span data-design-text-token="label-md">COPIAR CHAVE</span>
-            </button>
+            <button type="button" onclick="copyPixKey(this)" data-valor="LIVRE" data-default-label="COPIAR CHAVE" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-sm bg-accent-yellow text-on-accent-yellow border-2 border-outline rounded retro-btn-shadow font-label text-label-md uppercase tracking-wider hover:bg-accent-pink transition-colors duration-press shrink-0">
+  <span data-copy-icon class="material-symbols-outlined text-body-md" aria-hidden="true">content_copy</span>
+  <span data-copy-label>COPIAR CHAVE</span>
+</button>
           </div>
           <p class="font-body text-body-md text-on-surface max-w-prose text-pretty" data-design-text-token="body-md">
             Obrigado por chegar até aqui. Se não puder doar, compartilhar este site já é uma ajuda enorme.
