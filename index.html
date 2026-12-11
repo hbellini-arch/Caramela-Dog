@@ -532,49 +532,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
 
   </div>
 
-  <script>
-    function copyPixKey() {
-      var pixKey = "37c7df39-63cf-4244-83e0-61554bf93135";
-      var feedback = document.getElementById("copy-feedback");
-      var label = document.getElementById("copy-pix-label");
-      var icon = document.getElementById("copy-pix-icon");
 
-      function showCopied() {
-        if (feedback) {
-          feedback.classList.remove("hidden");
-          feedback.classList.add("flex");
-        }
-        if (label) label.textContent = "CHAVE COPIADA!";
-        if (icon) icon.textContent = "check";
-        setTimeout(function () {
-          if (label) label.textContent = "COPIA E COLA PIX";
-          if (icon) icon.textContent = "content_copy";
-        }, 2500);
-      }
-
-      if (navigator.clipboard && navigator.clipboard.writeText) {
-        navigator.clipboard.writeText(pixKey).then(showCopied).catch(function () {
-          fallbackCopy(pixKey);
-          showCopied();
-        });
-      } else {
-        fallbackCopy(pixKey);
-        showCopied();
-      }
-    }
-
-    function fallbackCopy(text) {
-      var ta = document.createElement("textarea");
-      ta.value = text;
-      ta.style.position = "fixed";
-      ta.style.opacity = "0";
-      document.body.appendChild(ta);
-      ta.focus();
-      ta.select();
-      try { document.execCommand("copy"); } catch (e) {}
-      document.body.removeChild(ta);
-    }
-  </script>
 <script>
   // === Códigos BR Code Pix válidos (com CRC16 correto) ===
   const PIX_PAYLOADS = {
