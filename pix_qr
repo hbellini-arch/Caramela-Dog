@@ -192,7 +192,9 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
           <!-- Real Scannable QR Code SVG for 37c7df39-63cf-4244-83e0-61554bf93135 -->
           <div class="flex flex-col items-center justify-center bg-surface-container border-2 border-outline rounded-md p-gutter-md gap-gutter-sm">
             <div class="bg-surface p-gutter-sm border-2 border-outline rounded-sm">
-              <img src="images/pix-qr-correto.png"
+              <img src="images/pix-qr-correto.png" 
+     onclick="trackClick('QR_SCAN', 'SCAN')" 
+     ...>
              alt="QR Code Pix válido para doar para a Caramela"
      class="w-44 h-44 block mx-auto rounded-lg"
      role="img"
@@ -216,11 +218,10 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
           <!-- Copy Button + Status Feedback -->
           <footer class="flex flex-col gap-gutter-sm">
             <!-- COMPONENT: button-with-icon -->
-           <button id="copy-pix-btn" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" type="button" onclick="copyPixKey(this)" data-valor="LIVRE" data-default-label="COPIA E COLA PIX" class="w-full inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-sm bg-accent-yellow text-on-accent-yellow border-2 border-outline rounded retro-btn-shadow font-label text-label-md uppercase tracking-wider hover:bg-accent-pink transition-colors duration-press">
+           <button id="copy-pix-btn" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" type="button" onclick="trackClick('COPIA_COLA', 'LIVRE'); copyPixKey(this)" data-valor="LIVRE" data-default-label="COPIA E COLA PIX" class="w-full inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-sm bg-accent-yellow text-on-accent-yellow border-2 border-outline rounded retro-btn-shadow font-label text-label-md uppercase tracking-wider hover:bg-accent-pink transition-colors duration-press">
   <span data-copy-icon class="material-symbols-outlined text-body-md" aria-hidden="true">content_copy</span>
   <span data-copy-label data-design-text-token="label-md">COPIA E COLA PIX</span>
 </button>
-
             <div id="copy-feedback" class="hidden items-center justify-center gap-gutter-xs bg-success-container text-on-success-container border-2 border-outline rounded-sm px-gutter-sm py-gutter-xs" role="status" aria-live="polite">
               <span class="material-symbols-outlined text-body-sm" aria-hidden="true">check_circle</span>
               <span class="font-label text-label-sm uppercase" data-design-text-token="label-sm">CHAVE COPIADA!</span>
@@ -285,10 +286,10 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
             </div>
             <div class="border-t-2 border-outline pt-gutter-sm flex items-center justify-between">
               <span class="font-label text-label-md tabular-nums" data-design-text-token="label-md">R$ 25,00</span>
-              <button onclick="copyPixKey(this)" data-valor="25" data-default-label="DOAR R$ 25,00"
-                      class="w-auto inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-sm bg-accent-yellow text-on-accent-yellow border-2 border-outline rounded retro-btn-shadow font-label text-label-md uppercase tracking-wider hover:bg-accent-pink transition-colors duration-press">
-                <span data-copy-label>DOAR R$ 25,00</span>
-              </button>
+             <button onclick="trackClick('DOAR_R25', '25'); copyPixKey(this)" data-valor="25" data-default-label="DOAR R$ 25,00"
+        class="w-auto inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-sm bg-accent-yellow text-on-accent-yellow border-2 border-outline rounded retro-btn-shadow font-label text-label-md uppercase tracking-wider hover:bg-accent-pink transition-colors duration-press">
+  <span data-copy-label>DOAR R$ 25,00</span>
+</button>
             </div>
           </article>
 
@@ -305,10 +306,10 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
             </div>
             <div class="border-t-2 border-outline pt-gutter-sm flex items-center justify-between">
               <span class="font-label text-label-md tabular-nums" data-design-text-token="label-md">R$ 50,00</span>
-              <button onclick="copyPixKey(this)" data-valor="50" data-default-label="DOAR R$ 50,00"
-                      class="w-auto inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-sm bg-accent-yellow text-on-accent-yellow border-2 border-outline rounded retro-btn-shadow font-label text-label-md uppercase tracking-wider hover:bg-accent-pink transition-colors duration-press">
-                <span data-copy-label>DOAR R$ 50,00</span>
-              </button>
+             <button onclick="trackClick('DOAR_R50', '50'); copyPixKey(this)" data-valor="50" data-default-label="DOAR R$ 50,00"
+        class="w-auto inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-sm bg-accent-yellow text-on-accent-yellow border-2 border-outline rounded retro-btn-shadow font-label text-label-md uppercase tracking-wider hover:bg-accent-pink transition-colors duration-press">
+  <span data-copy-label>DOAR R$ 50,00</span>
+</button>
             </div>
           </article>
 
@@ -325,10 +326,10 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
             </div>
             <div class="border-t-2 border-outline pt-gutter-sm flex items-center justify-between">
               <span class="font-label text-label-md tabular-nums" data-design-text-token="label-md">LIVRE</span>
-              <button onclick="copyPixKey(this)" data-valor="LIVRE" data-default-label="DOAR LIVRE"
-                      class="w-auto inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-sm bg-accent-yellow text-on-accent-yellow border-2 border-outline rounded retro-btn-shadow font-label text-label-md uppercase tracking-wider hover:bg-accent-pink transition-colors duration-press">
-                <span data-copy-label>DOAR LIVRE</span>
-              </button>
+             <button onclick="trackClick('DOAR_LIVRE', 'LIVRE'); copyPixKey(this)" data-valor="LIVRE" data-default-label="DOAR LIVRE"
+        class="w-auto inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-sm bg-accent-yellow text-on-accent-yellow border-2 border-outline rounded retro-btn-shadow font-label text-label-md uppercase tracking-wider hover:bg-accent-pink transition-colors duration-press">
+  <span data-copy-label>DOAR LIVRE</span>
+</button>
             </div>
           </article>
 
@@ -498,7 +499,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
               <span class="font-label text-label-sm uppercase text-on-surface-muted" data-design-text-token="label-sm">CHAVE PIX (ALEATÓRIA)</span>
               <code class="font-body text-body-sm select-all break-all tabular-nums" data-design-text-token="body-sm">37c7df39-63cf-4244-83e0-61554bf93135</code>
             </div>
-            <button type="button" onclick="copyPixKey(this)" data-valor="LIVRE" data-default-label="COPIAR CHAVE" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-sm bg-accent-yellow text-on-accent-yellow border-2 border-outline rounded retro-btn-shadow font-label text-label-md uppercase tracking-wider hover:bg-accent-pink transition-colors duration-press shrink-0">
+            <button type="button" onclick="trackClick('COPIAR_CHAVE', 'LIVRE'); copyPixKey(this)" data-valor="LIVRE" data-default-label="COPIAR CHAVE" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-sm bg-accent-yellow text-on-accent-yellow border-2 border-outline rounded retro-btn-shadow font-label text-label-md uppercase tracking-wider hover:bg-accent-pink transition-colors duration-press shrink-0">
   <span data-copy-icon class="material-symbols-outlined text-body-md" aria-hidden="true">content_copy</span>
   <span data-copy-label>COPIAR CHAVE</span>
 </button>
@@ -621,6 +622,24 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
     try { ok = document.execCommand("copy"); } catch (e) { ok = false; }
     document.body.removeChild(ta);
     return ok;
+  }
+</script>
+  <script>
+  // === Métrica de Cliques (Google Sheets) ===
+  // Sem cookies, sem dados pessoais - apenas contagem anônima
+  var TRACKING_URL = https://script.google.com/macros/s/AKfycbyjGZtrK66ipc1SP-ZmMSY9exc_qI7UcCWVPBMMtFF9VnuPRDUcHHru6vxnUE7YAb_2/exec;
+
+  function trackClick(botao, valor) {
+    try {
+      fetch(TRACKING_URL, {
+        method: "POST",
+        mode: "no-cors",
+        headers: { "Content-Type": "text/plain" },
+        body: JSON.stringify({ botao: botao, valor: valor })
+      });
+    } catch (e) {
+      // Silencioso: se falhar, não atrapalha a doação
+    }
   }
 </script>
 </body>
