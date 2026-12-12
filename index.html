@@ -493,16 +493,22 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
           <p class="font-body text-body-md text-on-surface max-w-prose text-pretty" data-design-text-token="body-md">
             Se a história da Caramela tocou você, saiba que qualquer contribuição faz diferença. Não existe valor pequeno quando o objetivo é garantir ração, vacinas e atendimento veterinário para quem não pode pedir por conta própria.
           </p>
-          <div class="bg-surface border-2 border-outline rounded-md p-gutter-md flex flex-col sm:flex-row sm:items-center justify-between gap-gutter-md">
-            <div class="flex flex-col gap-gutter-xs">
-              <span class="font-label text-label-sm uppercase text-on-surface-muted" data-design-text-token="label-sm">CHAVE PIX (ALEATÓRIA)</span>
-              <code class="font-body text-body-sm select-all break-all tabular-nums" data-design-text-token="body-sm">37c7df39-63cf-4244-83e0-61554bf93135</code>
-            </div>
-            <button type="button" onclick="trackClick('COPIAR_CHAVE', 'LIVRE'); copyPixKey(this)" data-valor="LIVRE" data-default-label="COPIAR CHAVE" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-sm bg-accent-yellow text-on-accent-yellow border-2 border-outline rounded retro-btn-shadow font-label text-label-md uppercase tracking-wider hover:bg-accent-pink transition-colors duration-press shrink-0">
-  <span data-copy-icon class="material-symbols-outlined text-body-md" aria-hidden="true">content_copy</span>
-  <span data-copy-label>COPIAR CHAVE</span>
-</button>
-          </div>
+       <div class="bg-surface border-2 border-outline rounded-md p-gutter-md flex flex-col gap-gutter-md">
+  <div class="flex flex-col gap-gutter-xs">
+    <span class="font-label text-label-sm uppercase text-on-surface-muted" data-design-text-token="label-sm">CHAVE PIX (ALEATÓRIA)</span>
+    <code class="font-body text-body-sm select-all break-all tabular-nums" data-design-text-token="body-sm">37c7df39-63cf-4244-83e0-61554bf93135</code>
+  </div>
+  <div class="flex flex-col sm:flex-row gap-gutter-sm">
+    <button type="button" onclick="trackClick('COPIAR_CHAVE', 'LIVRE'); copyPixKey(this)" data-valor="LIVRE" data-default-label="COPIAR CHAVE" class="w-full sm:w-auto inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-sm bg-accent-yellow text-on-accent-yellow border-2 border-outline rounded retro-btn-shadow font-label text-label-md uppercase tracking-wider hover:bg-accent-pink transition-colors duration-press">
+      <span data-copy-icon class="material-symbols-outlined text-body-md" aria-hidden="true">content_copy</span>
+      <span data-copy-label>COPIAR CHAVE</span>
+    </button>
+    <button type="button" onclick="sharePage()" class="w-full sm:w-auto inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-sm bg-surface text-on-surface border-2 border-outline rounded retro-btn-shadow font-label text-label-md uppercase tracking-wider hover:bg-accent-yellow transition-colors duration-press">
+      <span class="material-symbols-outlined text-body-md" aria-hidden="true">share</span>
+      <span>COMPARTILHAR</span>
+    </button>
+  </div>
+</div>
           <p class="font-body text-body-md text-on-surface max-w-prose text-pretty" data-design-text-token="body-md">
             Obrigado por chegar até aqui. Se não puder doar, compartilhar este site já é uma ajuda enorme.
           </p>
