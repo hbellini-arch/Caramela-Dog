@@ -184,27 +184,14 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
       <!-- Pix Key Verification & Privacy -->
       <section class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-lg items-stretch border-t-2 border-outline pt-gutter-xl">
 
-        <article class="lg:col-span-7 bg-surface border-2 border-outline rounded-md retro-card-shadow p-gutter-lg flex flex-col justify-between gap-gutter-md h-full">
-          <div class="flex flex-col gap-gutter-sm">
-            <header class="border-b-2 border-outline pb-gutter-sm">
-              <h2 class="font-headline text-title-sm uppercase" data-design-text-token="title-sm">5. CHAVE PIX OFICIAL</h2>
-            </header>
-            <p class="font-body text-body-md text-on-surface text-pretty" data-design-text-token="body-md">
-              Utilizamos exclusivamente uma chave Pix aleatória dedicada a esta campanha. Confira sempre se o código abaixo corresponde exatamente ao exibido no seu aplicativo bancário antes de confirmar a transferência.
-            </p>
-          </div>
-
-          <div class="bg-surface-container border-2 border-outline rounded-md p-gutter-md flex flex-col sm:flex-row sm:items-center justify-between gap-gutter-md">
-            <div class="flex flex-col gap-gutter-xs">
-              <span class="font-label text-label-sm uppercase text-on-surface" data-design-text-token="label-sm">CHAVE PIX OFICIAL</span>
-              <code class="font-body text-body-sm select-all break-all tabular-nums" data-design-text-token="body-sm">37c7df39-63cf-4244-83e0-61554bf93135</code>
-            </div>
-            <button type="button" onclick="copyPixKey()" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-sm bg-accent-yellow text-on-accent-yellow border-2 border-outline rounded retro-btn-shadow font-label text-label-md uppercase tracking-wider hover:bg-accent-pink transition-colors duration-press shrink-0">
-              <span id="copy-pix-icon" class="material-symbols-outlined text-body-md" aria-hidden="true">content_copy</span>
-              <span id="copy-pix-label" data-design-text-token="label-md">COPIAR CHAVE</span>
-            </button>
-          </div>
-        </article>
+       <article class="bg-surface border-2 border-outline rounded-md retro-card-shadow p-gutter-lg">
+  <header class="border-b-2 border-outline pb-gutter-sm mb-gutter-md">
+    <h2 class="font-headline text-title-sm uppercase" data-design-text-token="title-sm">5. CHAVE PIX OFICIAL</h2>
+  </header>
+  <p class="font-body text-body-md text-on-surface text-pretty">
+    Utilizamos exclusivamente uma chave Pix aleatória dedicada a esta campanha. Confira sempre se o código exibido no seu aplicativo bancário corresponde à chave oficial divulgada na página principal antes de confirmar a transferência.
+  </p>
+</article>
 
         <article class="lg:col-span-5 bg-surface border-2 border-outline rounded-md retro-card-shadow p-gutter-lg flex flex-col justify-between gap-gutter-md h-full">
           <div class="flex flex-col gap-gutter-sm">
