@@ -587,9 +587,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
     return ok;
   }
 </script>
-  <script>
-  // === Métrica de Cliques (Google Sheets) ===
-  // Sem cookies, sem dados pessoais - apenas contagem anônima
+ <script>
   var TRACKING_URL = "https://script.google.com/macros/s/AKfycbyjGZtrK66ipc1SP-ZmMSY9exc_qI7UcCWVPBMMtFF9VnuPRDUcHHru6vxnUE7YAb_2/exec";
 
   function trackClick(botao, valor) {
@@ -600,26 +598,39 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
         headers: { "Content-Type": "text/plain" },
         body: JSON.stringify({ botao: botao, valor: valor })
       });
-    } catch (e) {
-      // Silencioso: se falhar, não atrapalha a doação
+    } catch (e) { }
+  }
+
+  // === Função de Compartilhamento ===
+  function sharePage() {
+    var shareData = {
+      title: 'Ajude a Caramela 🐕',
+      text: 'A Caramela foi abandonada e agora precisa da nossa ajuda. Veja como você pode contribuir com ração e cuidados veterinários.',
+      url: window.location.href
+    };
+
+    if (navigator.share) {
+      navigator.share(shareData)
+        .then(function () { trackClick('COMPARTILHAR', 'WEB_SHARE'); })
+        .catch(function (err) {
+          if (err.name !== 'AbortError') {
+            trackClick('COMPARTILHAR', 'FALLBACK');
+            fallbackShare(shareData.url);
+          }
+        });
+    } else {
+      trackClick('COMPARTILHAR', 'FALLBACK');
+      fallbackShare(shareData.url);
     }
   }
-    <div class="bg-surface border-2 border-outline rounded-md p-gutter-md flex flex-col gap-gutter-md">
-  <div class="flex flex-col gap-gutter-xs">
-    <span class="font-label text-label-sm uppercase text-on-surface-muted" data-design-text-token="label-sm">CHAVE PIX (ALEATÓRIA)</span>
-    <code class="font-body text-body-sm select-all break-all tabular-nums" data-design-text-token="body-sm">37c7df39-63cf-4244-83e0-61554bf93135</code>
-  </div>
-  <div class="flex flex-col sm:flex-row gap-gutter-sm">
-    <button type="button" onclick="trackClick('COPIAR_CHAVE', 'LIVRE'); copyPixKey(this)" data-valor="LIVRE" data-default-label="COPIAR CHAVE" class="w-full sm:w-auto inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-sm bg-accent-yellow text-on-accent-yellow border-2 border-outline rounded retro-btn-shadow font-label text-label-md uppercase tracking-wider hover:bg-accent-pink transition-colors duration-press">
-      <span data-copy-icon class="material-symbols-outlined text-body-md" aria-hidden="true">content_copy</span>
-      <span data-copy-label>COPIAR CHAVE</span>
-    </button>
-    <button type="button" onclick="sharePage()" class="w-full sm:w-auto inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-sm bg-surface text-on-surface border-2 border-outline rounded retro-btn-shadow font-label text-label-md uppercase tracking-wider hover:bg-accent-yellow transition-colors duration-press">
-      <span class="material-symbols-outlined text-body-md" aria-hidden="true">share</span>
-      <span>COMPARTILHAR</span>
-    </button>
-  </div>
-</div>
+
+  function fallbackShare(url) {
+    navigator.clipboard.writeText(url).then(function () {
+      alert('Link copiado! Cole onde quiser compartilhar.');
+    }).catch(function () {
+      prompt('Copie o link abaixo:', url);
+    });
+  }
 </script>
 </body>
 </html>
