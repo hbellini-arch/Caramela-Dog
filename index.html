@@ -89,10 +89,19 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
   <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;600;700&amp;family=Silkscreen:wght@400;700&amp;display=swap" rel="stylesheet">
   <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
   <link href="https://cdn.jsdelivr.net/npm/pixelarticons@2.4.2/fonts/pixelart-icons-font.min.css" rel="stylesheet">
-  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
   <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+  </style>
+  <style>
+    [class*="pixelart-icons-font-"] {
+      font-size: 24px !important;
+      display: inline-block;
+      vertical-align: middle;
+      line-height: 1;
+    }
     .icon-pixel { font-size: 24px; line-height: 1; vertical-align: middle; }
     .retro-card-shadow { box-shadow: 4px 4px 0 #5E3023; }
+    ...
     .retro-btn-shadow { box-shadow: 3px 3px 0 #5E3023; }
     .retro-btn-shadow:active:not(:disabled) { transform: translate(2px, 2px); box-shadow: 1px 1px 0 #5E3023; }
     .retro-photo-grain {
