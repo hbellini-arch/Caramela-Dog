@@ -146,11 +146,18 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
 
     <main id="topo" class="flex-1 max-w-6xl w-full mx-auto px-gutter-md md:px-gutter-lg py-gutter-lg flex flex-col gap-gutter-xl">
 
-      <!-- Retro Banner with Pixel-Art Caramela -->
+           <!-- Retro Banner with Pixel-Art Caramela -->
       <section aria-label="Banner da campanha" class="bg-surface border-2 border-outline rounded-md retro-card-shadow px-gutter-lg py-gutter-md flex flex-col md:flex-row items-center justify-between gap-gutter-lg">
-        <div class="flex flex-col gap-gutter-xs text-center md:text-left">
+        <div class="flex flex-col gap-gutter-xs text-center md:text-left w-full min-w-0">
           <span class="font-label text-label-sm uppercase text-on-surface-muted" data-design-text-token="label-sm">ADOÇÃO RESPONSÁVEL // PIX DIRETO</span>
-          <h1 class="font-headline text-headline-md uppercase text-on-surface" data-design-text-token="headline-md">AJUDE A CARAMELA</h1>
+          <div class="marquee-container">
+            <div class="marquee-track font-headline text-headline-md uppercase text-on-surface tracking-wider">
+              <span class="shrink-0 px-gutter-lg">AJUDE A CARAMELA</span>
+              <span class="shrink-0 px-gutter-lg">AJUDE A CARAMELA</span>
+              <span class="shrink-0 px-gutter-lg">AJUDE A CARAMELA</span>
+              <span class="shrink-0 px-gutter-lg">AJUDE A CARAMELA</span>
+            </div>
+          </div>
           <p class="font-body text-body-md text-on-surface-muted max-w-prose text-pretty" data-design-text-token="body-md">
             Cada doação garante ração, vacinas e cuidado veterinário para a nova vida da Caramela.
           </p>
