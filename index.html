@@ -89,13 +89,32 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
   <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;600;700&amp;family=Silkscreen:wght@400;700&amp;display=swap" rel="stylesheet">
   <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
   <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: visible; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
-  <style>
-    
+   <style>
     /* === Marquee eletrônico (letreiro) === */
-  .marquee-track {
-    animation: none;
-  }
-}
+    @keyframes marquee-scroll {
+      0% { transform: translateX(0); }
+      100% { transform: translateX(-50%); }
+    }
+    .marquee-container {
+      overflow: hidden;
+      width: 100%;
+      -webkit-mask-image: linear-gradient(to right, transparent 0%, black 8%, black 92%, transparent 100%);
+      mask-image: linear-gradient(to right, transparent 0%, black 8%, black 92%, transparent 100%);
+    }
+    .marquee-track {
+      display: flex;
+      width: max-content;
+      animation: marquee-scroll 14s linear infinite;
+    }
+    .marquee-track:hover {
+      animation-play-state: paused;
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .marquee-track {
+        animation: none;
+      }
+    }
+    /* === Estilos retrô === */
     .retro-card-shadow { box-shadow: 4px 4px 0 #5E3023; }
     .retro-btn-shadow { box-shadow: 3px 3px 0 #5E3023; }
     .retro-btn-shadow:active:not(:disabled) { transform: translate(2px, 2px); box-shadow: 1px 1px 0 #5E3023; }
@@ -111,18 +130,6 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
       background-size: 180px 180px;
       mix-blend-mode: overlay;
       box-shadow: inset 0 0 42px rgba(45, 19, 12, 0.36);
-    }
-    @keyframes marquee-scroll {
-      0% { transform: translateX(0%); }
-      100% { transform: translateX(-50%); }
-    }
-    .marquee-track {
-      display: flex;
-      width: max-content;
-      animation: marquee-scroll 26s linear infinite;
-    }
-    @media (prefers-reduced-motion: reduce) {
-      .marquee-track { animation: none; }
     }
   </style>
 </head>
