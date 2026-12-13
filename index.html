@@ -88,15 +88,8 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
 </script>
   <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;600;700&amp;family=Silkscreen:wght@400;700&amp;display=swap" rel="stylesheet">
   <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
-  <link href="https://cdn.jsdelivr.net/npm/pixelarticons@2.4.2/fonts/pixelart-icons-font.min.css" rel="stylesheet">
-  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: visible; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
   <style>
-    [class*="pixelart-icons-font-"] {
-      font-size: 24px !important;
-      display: inline-block;
-      vertical-align: middle;
-      line-height: 1;
-    }
     .retro-card-shadow { box-shadow: 4px 4px 0 #5E3023; }
     .retro-btn-shadow { box-shadow: 3px 3px 0 #5E3023; }
     .retro-btn-shadow:active:not(:disabled) { transform: translate(2px, 2px); box-shadow: 1px 1px 0 #5E3023; }
@@ -193,7 +186,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
               <h2 class="font-headline text-title-sm uppercase" data-design-text-token="title-sm">DOAR VIA PIX</h2>
               <p class="font-body text-body-sm text-on-surface-muted" data-design-text-token="body-sm">QR Code e Copia e Cola</p>
             </div>
-            <i class="pixelart-icons-font-qr-code" aria-hidden="true"></i>
+            <span class="material-symbols-outlined text-[32px]" aria-hidden="true">qr_code_2</span>
           </header>
 
           <!-- Real Scannable QR Code SVG for 37c7df39-63cf-4244-83e0-61554bf93135 -->
@@ -240,7 +233,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
           <div class="flex flex-col gap-gutter-sm">
             <div class="flex items-center justify-between border-b-2 border-outline pb-gutter-sm">
               <h2 class="font-headline text-title-sm uppercase" data-design-text-token="title-sm">TRANSPARÊNCIA</h2>
-              <i class="pixelart-icons-font-shield-check" aria-hidden="true"></i>
+              <span class="material-symbols-outlined text-[32px]" aria-hidden="true">verified_user</span>
             </div>
             <p class="font-body text-body-sm text-on-surface text-pretty" data-design-text-token="body-sm">
               As contribuições feitas via Pix são doações voluntárias e irreversíveis, destinadas exclusivamente aos cuidados veterinários, alimentação e bem-estar do animal Caramela. Não há contrapartida financeira, comercial ou obrigação de entrega de produtos. O responsável pelo site se compromete a prestar contas do uso dos recursos por meio das atualizações publicadas no grupo do Telegram.
@@ -250,14 +243,14 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
             <div class="bg-surface-container border-2 border-outline rounded-sm p-gutter-sm flex flex-col gap-gutter-xs">
               <div class="flex items-center justify-between gap-gutter-xs">
                 <span class="font-headline text-label-sm uppercase text-on-surface" data-design-text-token="label-sm">grupo NO TELEGRAM</span>
-                <i class="pixelart-icons-font-send" aria-hidden="true"></i>
+                <span class="material-symbols-outlined text-[24px]" aria-hidden="true">send</span>
               </div>
               <p class="font-body text-body-sm text-on-surface text-pretty" data-design-text-token="body-sm">
                 Fotos, vídeos, atualizações e prestação de contas para doadores (@CaramelaDog).
               </p>
               <a href="https://t.me/CaramelaDog" target="_blank" rel="noopener noreferrer" class="w-full inline-flex items-center justify-center gap-gutter-xs px-gutter-sm py-gutter-xs bg-accent-yellow text-on-accent-yellow border-2 border-outline rounded-sm retro-btn-shadow font-label text-label-sm hover:bg-accent-pink transition-colors duration-press">
                 <span data-design-text-token="label-sm">t.me/CaramelaDog</span>
-                <i class="pixelart-icons-font-external-link" aria-hidden="true"></i>
+                <span class="material-symbols-outlined text-[20px]" aria-hidden="true">open_in_new</span>
               </a>
             </div>
           </div>
@@ -269,7 +262,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
       <section id="apoio" class="flex flex-col gap-gutter-lg border-t-2 border-outline pt-gutter-xl">
         <div class="flex flex-wrap items-baseline justify-between gap-gutter-sm">
           <div class="flex items-center gap-gutter-sm">
-            <i class="pixelart-icons-font-package" aria-hidden="true"></i>
+            <span class="material-symbols-outlined text-[32px]" aria-hidden="true">inventory_2</span>
             <h2 class="font-headline text-headline-md uppercase" data-design-text-token="headline-md">PARA A CARAMELA</h2>
           </div>
           <span class="font-label text-label-sm uppercase text-on-surface-muted" data-design-text-token="label-sm">
@@ -283,7 +276,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
           <article class="bg-surface border-2 border-outline rounded-md retro-card-shadow p-gutter-lg flex flex-col justify-between gap-gutter-md h-full">
             <div class="flex flex-col gap-gutter-sm">
               <div class="w-10 h-10 bg-accent-yellow border-2 border-outline rounded-sm flex items-center justify-center">
-                <i class="pixelart-icons-font-bone text-on-accent-yellow" aria-hidden="true"></i>
+                <span class="material-symbols-outlined text-[24px] text-on-accent-yellow" aria-hidden="true">pets</span>
               </div>
               <h3 class="font-headline text-title-sm uppercase" data-design-text-token="title-sm">RAÇÃO &amp; PETISCOS</h3>
               <p class="font-body text-body-sm text-on-surface-muted text-pretty" data-design-text-token="body-sm">
@@ -303,7 +296,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
           <article class="bg-surface border-2 border-outline rounded-md retro-card-shadow p-gutter-lg flex flex-col justify-between gap-gutter-md h-full">
             <div class="flex flex-col gap-gutter-sm">
               <div class="w-10 h-10 bg-accent-pink border-2 border-outline rounded-sm flex items-center justify-center">
-                <i class="pixelart-icons-font-syringe text-on-accent-pink" aria-hidden="true"></i>
+                <span class="material-symbols-outlined text-[24px] text-on-accent-pink" aria-hidden="true">vaccines</span>
               </div>
               <h3 class="font-headline text-title-sm uppercase" data-design-text-token="title-sm">VACINAS &amp; VET</h3>
               <p class="font-body text-body-sm text-on-surface-muted text-pretty" data-design-text-token="body-sm">
@@ -323,7 +316,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
           <article class="bg-surface border-2 border-outline rounded-md retro-card-shadow p-gutter-lg flex flex-col justify-between gap-gutter-md h-full">
             <div class="flex flex-col gap-gutter-sm">
               <div class="w-10 h-10 bg-accent-blue border-2 border-outline rounded-sm flex items-center justify-center">
-                <i class="pixelart-icons-font-bed text-on-accent-blue" aria-hidden="true"></i>
+                <span class="material-symbols-outlined text-[24px] text-on-accent-blue" aria-hidden="true">bed</span>
               </div>
               <h3 class="font-headline text-title-sm uppercase" data-design-text-token="title-sm">CONFORTO &amp; LAR</h3>
               <p class="font-body text-body-sm text-on-surface-muted text-pretty" data-design-text-token="body-sm">
@@ -346,7 +339,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
       <section id="conheca" class="flex flex-col gap-gutter-lg border-t-2 border-outline pt-gutter-xl">
         <div class="flex flex-wrap items-baseline justify-between gap-gutter-sm">
           <div class="flex items-center gap-gutter-sm">
-            <i class="pixelart-icons-font-dog" aria-hidden="true"></i>
+            <span class="material-symbols-outlined text-[32px]" aria-hidden="true">pets</span>
             <h2 class="font-headline text-headline-md uppercase" data-design-text-token="headline-md">CONHEÇA A CARAMELA</h2>
           </div>
           <span class="font-label text-label-sm uppercase text-on-surface-muted" data-design-text-token="label-sm">
@@ -376,7 +369,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
       <section class="flex flex-col gap-gutter-lg border-t-2 border-outline pt-gutter-xl">
         <div class="flex flex-wrap items-baseline justify-between gap-gutter-sm">
           <div class="flex items-center gap-gutter-sm">
-            <i class="pixelart-icons-font-heart" aria-hidden="true"></i>
+            <span class="material-symbols-outlined text-[32px]" aria-hidden="true" style="overflow: visible;">favorite</span>
             <h2 class="font-headline text-headline-md uppercase" data-design-text-token="headline-md">POR QUE ANIMAIS FAZEM TÃO BEM?</h2>
           </div>
           <span class="font-label text-label-sm uppercase text-on-surface-muted" data-design-text-token="label-sm">
@@ -391,7 +384,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
         <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-md items-stretch">
           <article class="bg-surface border-2 border-outline rounded-md p-gutter-md flex items-start gap-gutter-md h-full">
             <div class="w-10 h-10 bg-accent-yellow border-2 border-outline rounded-sm flex items-center justify-center shrink-0">
-              <i class="pixelart-icons-font-meditation text-on-accent-yellow" aria-hidden="true"></i>
+              <span class="material-symbols-outlined text-[24px] text-on-accent-yellow" aria-hidden="true">spa</span>
             </div>
             <div class="flex flex-col gap-gutter-xs">
               <h3 class="font-headline text-title-sm uppercase" data-design-text-token="title-sm">REDUZEM ESTRESSE E ANSIEDADE</h3>
@@ -403,7 +396,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
 
           <article class="bg-surface border-2 border-outline rounded-md p-gutter-md flex items-start gap-gutter-md h-full">
             <div class="w-10 h-10 bg-accent-blue border-2 border-outline rounded-sm flex items-center justify-center shrink-0">
-              <i class="pixelart-icons-font-users text-on-accent-blue" aria-hidden="true"></i>
+              <span class="material-symbols-outlined text-[24px] text-on-accent-blue" aria-hidden="true">group</span>
             </div>
             <div class="flex flex-col gap-gutter-xs">
               <h3 class="font-headline text-title-sm uppercase" data-design-text-token="title-sm">COMBATEM A SOLIDÃO</h3>
@@ -415,7 +408,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
 
           <article class="bg-surface border-2 border-outline rounded-md p-gutter-md flex items-start gap-gutter-md h-full">
             <div class="w-10 h-10 bg-accent-yellow border-2 border-outline rounded-sm flex items-center justify-center shrink-0">
-              <i class="pixelart-icons-font-walking text-on-accent-yellow" aria-hidden="true"></i>
+              <span class="material-symbols-outlined text-[24px] text-on-accent-yellow" aria-hidden="true">directions_walk</span>
             </div>
             <div class="flex flex-col gap-gutter-xs">
               <h3 class="font-headline text-title-sm uppercase" data-design-text-token="title-sm">INCENTIVAM ROTINA E MOVIMENTO</h3>
@@ -427,7 +420,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
 
           <article class="bg-surface border-2 border-outline rounded-md p-gutter-md flex items-start gap-gutter-md h-full">
             <div class="w-10 h-10 bg-accent-blue border-2 border-outline rounded-sm flex items-center justify-center shrink-0">
-              <i class="pixelart-icons-font-heartbeat text-on-accent-blue" aria-hidden="true"></i>
+              <span class="material-symbols-outlined text-[24px] text-on-accent-blue" aria-hidden="true">monitor_heart</span>
             </div>
             <div class="flex flex-col gap-gutter-xs">
               <h3 class="font-headline text-title-sm uppercase" data-design-text-token="title-sm">MELHORAM A SAÚDE CARDIOVASCULAR</h3>
@@ -439,7 +432,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
 
           <article class="md:col-span-2 bg-surface border-2 border-outline rounded-md p-gutter-md flex items-start gap-gutter-md">
             <div class="w-10 h-10 bg-accent-yellow border-2 border-outline rounded-sm flex items-center justify-center shrink-0">
-              <i class="pixelart-icons-font-hand-heart text-on-accent-yellow" aria-hidden="true"></i>
+              <span class="material-symbols-outlined text-[24px] text-on-accent-yellow" aria-hidden="true">volunteer_activism</span>
             </div>
             <div class="flex flex-col gap-gutter-xs">
               <h3 class="font-headline text-title-sm uppercase" data-design-text-token="title-sm">ENSINAM EMPATIA E RESPONSABILIDADE</h3>
@@ -495,7 +488,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
         <article class="bg-surface-container border-2 border-outline rounded-md retro-card-shadow p-gutter-lg md:p-gutter-xl flex flex-col gap-gutter-md">
           <div class="flex flex-wrap items-center justify-between gap-gutter-sm border-b-2 border-outline pb-gutter-sm">
             <h2 class="font-headline text-headline-md uppercase" data-design-text-token="headline-md">COMO VOCÊ PODE AJUDAR</h2>
-            <i class="pixelart-icons-font-paw" aria-hidden="true"></i>
+            <span class="material-symbols-outlined text-[32px]" aria-hidden="true">pets</span>
           </div>
           <p class="font-body text-body-md text-on-surface max-w-prose text-pretty" data-design-text-token="body-md">
             Se a história da Caramela tocou você, saiba que qualquer contribuição faz diferença. Não existe valor pequeno quando o objetivo é garantir ração, vacinas e atendimento veterinário para quem não pode pedir por conta própria.
@@ -511,7 +504,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
                 <span data-copy-label>COPIAR CHAVE</span>
               </button>
               <button type="button" onclick="sharePage()" class="w-full sm:w-auto inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-sm bg-surface text-on-surface border-2 border-outline rounded retro-btn-shadow font-label text-label-md uppercase tracking-wider hover:bg-accent-yellow transition-colors duration-press">
-                <i class="pixelart-icons-font-share" aria-hidden="true"></i>
+                <span class="material-symbols-outlined text-[24px]" aria-hidden="true">share</span>
                 <span>COMPARTILHAR</span>
               </button>
             </div>
