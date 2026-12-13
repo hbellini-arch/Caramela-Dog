@@ -88,8 +88,10 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
 </script>
   <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;600;700&amp;family=Silkscreen:wght@400;700&amp;display=swap" rel="stylesheet">
   <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/pixelarticons@2.4.2/fonts/pixelart-icons-font.min.css" rel="stylesheet">
   <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
   <style>
+    .icon-pixel { font-size: 24px; line-height: 1; vertical-align: middle; }
     .retro-card-shadow { box-shadow: 4px 4px 0 #5E3023; }
     .retro-btn-shadow { box-shadow: 3px 3px 0 #5E3023; }
     .retro-btn-shadow:active:not(:disabled) { transform: translate(2px, 2px); box-shadow: 1px 1px 0 #5E3023; }
@@ -144,7 +146,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
       <section aria-label="Banner da campanha" class="bg-surface border-2 border-outline rounded-md retro-card-shadow px-gutter-lg py-gutter-md flex flex-col md:flex-row items-center justify-between gap-gutter-lg">
         <div class="flex flex-col gap-gutter-xs text-center md:text-left">
           <span class="font-label text-label-sm uppercase text-on-surface-muted" data-design-text-token="label-sm">ADOÇÃO RESPONSÁVEL // PIX DIRETO</span>
-         <h1 class="font-headline text-headline-md uppercase text-on-surface" data-design-text-token="headline-md">AJUDE A CARAMELA</h1>
+          <h1 class="font-headline text-headline-md uppercase text-on-surface" data-design-text-token="headline-md">AJUDE A CARAMELA</h1>
           <p class="font-body text-body-md text-on-surface-muted max-w-prose text-pretty" data-design-text-token="body-md">
             Cada doação garante ração, vacinas e cuidado veterinário para a nova vida da Caramela.
           </p>
@@ -165,9 +167,9 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
 
           <div class="flex flex-col gap-gutter-xs">
             <div class="flex items-center justify-between gap-gutter-sm">
-             <h2 class="font-headline text-headline-md uppercase" data-design-text-token="headline-md">
-  CARAMELA
-</h2>
+              <h2 class="font-headline text-headline-md uppercase" data-design-text-token="headline-md">
+                CARAMELA
+              </h2>
               <!-- COMPONENT: badge-numeric -->
               <span data-component-id="badge-numeric" data-component-type="badge" data-component-variant="numeric" role="status" class="inline-flex items-center px-gutter-sm py-gutter-xs bg-accent-yellow text-on-accent-yellow border-2 border-outline rounded-sm font-label text-label-sm uppercase shrink-0">
                 <span data-design-text-token="label-sm">ADOTADA</span>
@@ -186,19 +188,19 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
               <h2 class="font-headline text-title-sm uppercase" data-design-text-token="title-sm">DOAR VIA PIX</h2>
               <p class="font-body text-body-sm text-on-surface-muted" data-design-text-token="body-sm">QR Code e Copia e Cola</p>
             </div>
-            <span class="material-symbols-outlined text-headline-md" aria-hidden="true">qr_code_2</span>
+            <i class="pixelart-icons-font-qr-code text-headline-md" aria-hidden="true"></i>
           </header>
 
           <!-- Real Scannable QR Code SVG for 37c7df39-63cf-4244-83e0-61554bf93135 -->
           <div class="flex flex-col items-center justify-center bg-surface-container border-2 border-outline rounded-md p-gutter-md gap-gutter-sm">
             <div class="bg-surface p-gutter-sm border-2 border-outline rounded-sm">
-             <img src="images/pix-qr-correto.png"
-     onclick="trackClick('QR_SCAN', 'SCAN')"
-     alt="QR Code Pix válido para doar para a Caramela"
-     class="w-44 h-44 block mx-auto rounded-lg"
-     role="img"
-     aria-label="QR Code Pix válido - escaneie no app do seu banco">
-</div>
+              <img src="images/pix-qr-correto.png"
+                   onclick="trackClick('QR_SCAN', 'SCAN')"
+                   alt="QR Code Pix válido para doar para a Caramela"
+                   class="w-44 h-44 block mx-auto rounded-lg"
+                   role="img"
+                   aria-label="QR Code Pix válido - escaneie no app do seu banco">
+            </div>
             <span class="font-label text-label-sm uppercase text-on-surface" data-design-text-token="label-sm">
               ESCANEIE NO APP DO BANCO
             </span>
@@ -233,7 +235,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
           <div class="flex flex-col gap-gutter-sm">
             <div class="flex items-center justify-between border-b-2 border-outline pb-gutter-sm">
               <h2 class="font-headline text-title-sm uppercase" data-design-text-token="title-sm">TRANSPARÊNCIA</h2>
-              <span class="material-symbols-outlined text-body-md" aria-hidden="true">verified_user</span>
+              <i class="pixelart-icons-font-shield-check text-headline-md" aria-hidden="true"></i>
             </div>
             <p class="font-body text-body-sm text-on-surface text-pretty" data-design-text-token="body-sm">
               As contribuições feitas via Pix são doações voluntárias e irreversíveis, destinadas exclusivamente aos cuidados veterinários, alimentação e bem-estar do animal Caramela. Não há contrapartida financeira, comercial ou obrigação de entrega de produtos. O responsável pelo site se compromete a prestar contas do uso dos recursos por meio das atualizações publicadas no grupo do Telegram.
@@ -243,14 +245,14 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
             <div class="bg-surface-container border-2 border-outline rounded-sm p-gutter-sm flex flex-col gap-gutter-xs">
               <div class="flex items-center justify-between gap-gutter-xs">
                 <span class="font-headline text-label-sm uppercase text-on-surface" data-design-text-token="label-sm">grupo NO TELEGRAM</span>
-                <span class="material-symbols-outlined text-body-sm text-on-surface" aria-hidden="true">send</span>
+                <i class="pixelart-icons-font-send text-body-md text-on-surface" aria-hidden="true"></i>
               </div>
               <p class="font-body text-body-sm text-on-surface text-pretty" data-design-text-token="body-sm">
                 Fotos, vídeos, atualizações e prestação de contas para doadores (@CaramelaDog).
               </p>
               <a href="https://t.me/CaramelaDog" target="_blank" rel="noopener noreferrer" class="w-full inline-flex items-center justify-center gap-gutter-xs px-gutter-sm py-gutter-xs bg-accent-yellow text-on-accent-yellow border-2 border-outline rounded-sm retro-btn-shadow font-label text-label-sm hover:bg-accent-pink transition-colors duration-press">
                 <span data-design-text-token="label-sm">t.me/CaramelaDog</span>
-                <span class="material-symbols-outlined text-body-sm" aria-hidden="true">open_in_new</span>
+                <i class="pixelart-icons-font-external-link text-body-sm" aria-hidden="true"></i>
               </a>
             </div>
           </div>
@@ -262,7 +264,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
       <section id="apoio" class="flex flex-col gap-gutter-lg border-t-2 border-outline pt-gutter-xl">
         <div class="flex flex-wrap items-baseline justify-between gap-gutter-sm">
           <div class="flex items-center gap-gutter-sm">
-            <span class="material-symbols-outlined text-headline-md" aria-hidden="true">inventory_2</span>
+            <i class="pixelart-icons-font-package text-headline-md" aria-hidden="true"></i>
             <h2 class="font-headline text-headline-md uppercase" data-design-text-token="headline-md">PARA A CARAMELA</h2>
           </div>
           <span class="font-label text-label-sm uppercase text-on-surface-muted" data-design-text-token="label-sm">
@@ -276,7 +278,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
           <article class="bg-surface border-2 border-outline rounded-md retro-card-shadow p-gutter-lg flex flex-col justify-between gap-gutter-md h-full">
             <div class="flex flex-col gap-gutter-sm">
               <div class="w-10 h-10 bg-accent-yellow border-2 border-outline rounded-sm flex items-center justify-center">
-                <span class="material-symbols-outlined text-body-md" aria-hidden="true">rice_bowl</span>
+                <i class="pixelart-icons-font-bone text-headline-md text-on-accent-yellow" aria-hidden="true"></i>
               </div>
               <h3 class="font-headline text-title-sm uppercase" data-design-text-token="title-sm">RAÇÃO &amp; PETISCOS</h3>
               <p class="font-body text-body-sm text-on-surface-muted text-pretty" data-design-text-token="body-sm">
@@ -296,7 +298,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
           <article class="bg-surface border-2 border-outline rounded-md retro-card-shadow p-gutter-lg flex flex-col justify-between gap-gutter-md h-full">
             <div class="flex flex-col gap-gutter-sm">
               <div class="w-10 h-10 bg-accent-pink border-2 border-outline rounded-sm flex items-center justify-center">
-                <span class="material-symbols-outlined text-body-md" aria-hidden="true">vaccines</span>
+                <i class="pixelart-icons-font-syringe text-headline-md text-on-accent-pink" aria-hidden="true"></i>
               </div>
               <h3 class="font-headline text-title-sm uppercase" data-design-text-token="title-sm">VACINAS &amp; VET</h3>
               <p class="font-body text-body-sm text-on-surface-muted text-pretty" data-design-text-token="body-sm">
@@ -316,7 +318,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
           <article class="bg-surface border-2 border-outline rounded-md retro-card-shadow p-gutter-lg flex flex-col justify-between gap-gutter-md h-full">
             <div class="flex flex-col gap-gutter-sm">
               <div class="w-10 h-10 bg-accent-blue border-2 border-outline rounded-sm flex items-center justify-center">
-                <span class="material-symbols-outlined text-body-md" aria-hidden="true">bed</span>
+                <i class="pixelart-icons-font-bed text-headline-md text-on-accent-blue" aria-hidden="true"></i>
               </div>
               <h3 class="font-headline text-title-sm uppercase" data-design-text-token="title-sm">CONFORTO &amp; LAR</h3>
               <p class="font-body text-body-sm text-on-surface-muted text-pretty" data-design-text-token="body-sm">
@@ -339,7 +341,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
       <section id="conheca" class="flex flex-col gap-gutter-lg border-t-2 border-outline pt-gutter-xl">
         <div class="flex flex-wrap items-baseline justify-between gap-gutter-sm">
           <div class="flex items-center gap-gutter-sm">
-            <span class="material-symbols-outlined text-headline-md" aria-hidden="true">pets</span>
+            <i class="pixelart-icons-font-dog text-headline-md" aria-hidden="true"></i>
             <h2 class="font-headline text-headline-md uppercase" data-design-text-token="headline-md">CONHEÇA A CARAMELA</h2>
           </div>
           <span class="font-label text-label-sm uppercase text-on-surface-muted" data-design-text-token="label-sm">
@@ -369,7 +371,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
       <section class="flex flex-col gap-gutter-lg border-t-2 border-outline pt-gutter-xl">
         <div class="flex flex-wrap items-baseline justify-between gap-gutter-sm">
           <div class="flex items-center gap-gutter-sm">
-            <span class="material-symbols-outlined text-headline-md" aria-hidden="true" style="overflow: visible;">favorite</span>
+            <i class="pixelart-icons-font-heart text-headline-md" aria-hidden="true"></i>
             <h2 class="font-headline text-headline-md uppercase" data-design-text-token="headline-md">POR QUE ANIMAIS FAZEM TÃO BEM?</h2>
           </div>
           <span class="font-label text-label-sm uppercase text-on-surface-muted" data-design-text-token="label-sm">
@@ -384,19 +386,19 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
         <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-md items-stretch">
           <article class="bg-surface border-2 border-outline rounded-md p-gutter-md flex items-start gap-gutter-md h-full">
             <div class="w-10 h-10 bg-accent-yellow border-2 border-outline rounded-sm flex items-center justify-center shrink-0">
-              <span class="material-symbols-outlined text-body-md text-on-accent-yellow" aria-hidden="true">spa</span>
+              <i class="pixelart-icons-font-meditation text-headline-md text-on-accent-yellow" aria-hidden="true"></i>
             </div>
             <div class="flex flex-col gap-gutter-xs">
               <h3 class="font-headline text-title-sm uppercase" data-design-text-token="title-sm">REDUZEM ESTRESSE E ANSIEDADE</h3>
               <p class="font-body text-body-sm text-on-surface-muted text-pretty" data-design-text-token="body-sm">
-                Acariciar um cachorro libera ocitocina, o “hormônio do amor”, e diminui os níveis de cortisol.
+                Acariciar um cachorro libera ocitocina, o "hormônio do amor", e diminui os níveis de cortisol.
               </p>
             </div>
           </article>
 
           <article class="bg-surface border-2 border-outline rounded-md p-gutter-md flex items-start gap-gutter-md h-full">
             <div class="w-10 h-10 bg-accent-blue border-2 border-outline rounded-sm flex items-center justify-center shrink-0">
-              <span class="material-symbols-outlined text-body-md text-on-accent-blue" aria-hidden="true">group</span>
+              <i class="pixelart-icons-font-users text-headline-md text-on-accent-blue" aria-hidden="true"></i>
             </div>
             <div class="flex flex-col gap-gutter-xs">
               <h3 class="font-headline text-title-sm uppercase" data-design-text-token="title-sm">COMBATEM A SOLIDÃO</h3>
@@ -408,7 +410,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
 
           <article class="bg-surface border-2 border-outline rounded-md p-gutter-md flex items-start gap-gutter-md h-full">
             <div class="w-10 h-10 bg-accent-yellow border-2 border-outline rounded-sm flex items-center justify-center shrink-0">
-              <span class="material-symbols-outlined text-body-md text-on-accent-yellow" aria-hidden="true">directions_walk</span>
+              <i class="pixelart-icons-font-walking text-headline-md text-on-accent-yellow" aria-hidden="true"></i>
             </div>
             <div class="flex flex-col gap-gutter-xs">
               <h3 class="font-headline text-title-sm uppercase" data-design-text-token="title-sm">INCENTIVAM ROTINA E MOVIMENTO</h3>
@@ -420,7 +422,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
 
           <article class="bg-surface border-2 border-outline rounded-md p-gutter-md flex items-start gap-gutter-md h-full">
             <div class="w-10 h-10 bg-accent-blue border-2 border-outline rounded-sm flex items-center justify-center shrink-0">
-              <span class="material-symbols-outlined text-body-md text-on-accent-blue" aria-hidden="true">monitor_heart</span>
+              <i class="pixelart-icons-font-heartbeat text-headline-md text-on-accent-blue" aria-hidden="true"></i>
             </div>
             <div class="flex flex-col gap-gutter-xs">
               <h3 class="font-headline text-title-sm uppercase" data-design-text-token="title-sm">MELHORAM A SAÚDE CARDIOVASCULAR</h3>
@@ -432,7 +434,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
 
           <article class="md:col-span-2 bg-surface border-2 border-outline rounded-md p-gutter-md flex items-start gap-gutter-md">
             <div class="w-10 h-10 bg-accent-yellow border-2 border-outline rounded-sm flex items-center justify-center shrink-0">
-              <span class="material-symbols-outlined text-body-md text-on-accent-yellow" aria-hidden="true">volunteer_activism</span>
+              <i class="pixelart-icons-font-hand-heart text-headline-md text-on-accent-yellow" aria-hidden="true"></i>
             </div>
             <div class="flex flex-col gap-gutter-xs">
               <h3 class="font-headline text-title-sm uppercase" data-design-text-token="title-sm">ENSINAM EMPATIA E RESPONSABILIDADE</h3>
@@ -457,7 +459,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
             <h2 class="font-headline text-title-sm uppercase" data-design-text-token="title-sm">ADOTAR É UM ATO DE CORAGEM (E DE AMOR)</h2>
           </header>
           <p class="font-body text-body-md text-on-surface text-pretty" data-design-text-token="body-md">
-            Nos abrigos e nas ruas do Brasil, existem milhões de animais esperando por uma chance. A Caramela é apenas um rosto entre tantos. Quando você adota, você não está apenas salvando um animal — está dizendo “não” à indústria da compra e venda de pets e “sim” a uma vida que importa.
+            Nos abrigos e nas ruas do Brasil, existem milhões de animais esperando por uma chance. A Caramela é apenas um rosto entre tantos. Quando você adota, você não está apenas salvando um animal — está dizendo "não" à indústria da compra e venda de pets e "sim" a uma vida que importa.
           </p>
           <p class="font-body text-body-md text-on-surface text-pretty" data-design-text-token="body-md">
             Adotar também é um posicionamento ético: é reconhecer que nenhum ser vivo deveria ser tratado como mercadoria. Cada cachorro, gato, coelho ou pássaro que ganha um lar é uma história reescrita com carinho.
@@ -473,9 +475,10 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
           </p>
           <p class="font-body text-body-md text-on-surface text-pretty" data-design-text-token="body-md">
             Ao longo de milhares de anos, o ser humano retirou esses animais da natureza, moldou suas características e os tornou dependentes do nosso cuidado. Um cachorro de rua não escolheu viver na rua. Um gato abandonado não decidiu ser descartado. Eles estão nessa situação porque, em algum momento, a responsabilidade humana falhou.
-          <blockquote class="border-l-4 border-accent-yellow bg-surface-container p-gutter-md my-gutter-md font-body text-body-md text-on-surface italic">
-  "Domesticar um animal é firmar um contrato silencioso: eu cuido de você, em troca da sua companhia. Quebrar esse contrato é covardia. Honrá-lo é o mínimo que devemos como seres conscientes."
-</blockquote>
+          </p>
+          <p class="font-body text-body-md text-on-surface text-pretty" data-design-text-token="body-md">
+            Domesticar um animal é firmar um contrato silencioso: eu cuido de você, em troca da sua companhia. Quebrar esse contrato é covardia. Honrá-lo é o mínimo que devemos como seres conscientes.
+          </p>
           <p class="font-body text-body-md text-on-surface text-pretty" data-design-text-token="body-md">
             Cuidar da Caramela é a minha forma de honrar esse contrato. E é por isso que qualquer ajuda faz diferença.
           </p>
@@ -487,27 +490,27 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
         <article class="bg-surface-container border-2 border-outline rounded-md retro-card-shadow p-gutter-lg md:p-gutter-xl flex flex-col gap-gutter-md">
           <div class="flex flex-wrap items-center justify-between gap-gutter-sm border-b-2 border-outline pb-gutter-sm">
             <h2 class="font-headline text-headline-md uppercase" data-design-text-token="headline-md">COMO VOCÊ PODE AJUDAR</h2>
-            <span class="material-symbols-outlined text-headline-md" aria-hidden="true">pets</span>
+            <i class="pixelart-icons-font-paw text-headline-md" aria-hidden="true"></i>
           </div>
           <p class="font-body text-body-md text-on-surface max-w-prose text-pretty" data-design-text-token="body-md">
             Se a história da Caramela tocou você, saiba que qualquer contribuição faz diferença. Não existe valor pequeno quando o objetivo é garantir ração, vacinas e atendimento veterinário para quem não pode pedir por conta própria.
           </p>
-       <div class="bg-surface border-2 border-outline rounded-md p-gutter-md flex flex-col gap-gutter-md">
-  <div class="flex flex-col gap-gutter-xs">
-    <span class="font-label text-label-sm uppercase text-on-surface-muted" data-design-text-token="label-sm">CHAVE PIX (ALEATÓRIA)</span>
-    <code class="font-body text-body-sm select-all break-all tabular-nums" data-design-text-token="body-sm">37c7df39-63cf-4244-83e0-61554bf93135</code>
-  </div>
-  <div class="flex flex-col sm:flex-row gap-gutter-sm">
-    <button type="button" onclick="trackClick('COPIAR_CHAVE', 'LIVRE'); copyPixKey(this)" data-valor="LIVRE" data-default-label="COPIAR CHAVE" class="w-full sm:w-auto inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-sm bg-accent-yellow text-on-accent-yellow border-2 border-outline rounded retro-btn-shadow font-label text-label-md uppercase tracking-wider hover:bg-accent-pink transition-colors duration-press">
-      <span data-copy-icon class="material-symbols-outlined text-body-md" aria-hidden="true">content_copy</span>
-      <span data-copy-label>COPIAR CHAVE</span>
-    </button>
-    <button type="button" onclick="sharePage()" class="w-full sm:w-auto inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-sm bg-surface text-on-surface border-2 border-outline rounded retro-btn-shadow font-label text-label-md uppercase tracking-wider hover:bg-accent-yellow transition-colors duration-press">
-      <span class="material-symbols-outlined text-body-md" aria-hidden="true">share</span>
-      <span>COMPARTILHAR</span>
-    </button>
-  </div>
-</div>
+          <div class="bg-surface border-2 border-outline rounded-md p-gutter-md flex flex-col gap-gutter-md">
+            <div class="flex flex-col gap-gutter-xs">
+              <span class="font-label text-label-sm uppercase text-on-surface-muted" data-design-text-token="label-sm">CHAVE PIX (ALEATÓRIA)</span>
+              <code class="font-body text-body-sm select-all break-all tabular-nums" data-design-text-token="body-sm">37c7df39-63cf-4244-83e0-61554bf93135</code>
+            </div>
+            <div class="flex flex-col sm:flex-row gap-gutter-sm">
+              <button type="button" onclick="trackClick('COPIAR_CHAVE', 'LIVRE'); copyPixKey(this)" data-valor="LIVRE" data-default-label="COPIAR CHAVE" class="w-full sm:w-auto inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-sm bg-accent-yellow text-on-accent-yellow border-2 border-outline rounded retro-btn-shadow font-label text-label-md uppercase tracking-wider hover:bg-accent-pink transition-colors duration-press">
+                <span data-copy-icon class="material-symbols-outlined text-body-md" aria-hidden="true">content_copy</span>
+                <span data-copy-label>COPIAR CHAVE</span>
+              </button>
+              <button type="button" onclick="sharePage()" class="w-full sm:w-auto inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-sm bg-surface text-on-surface border-2 border-outline rounded retro-btn-shadow font-label text-label-md uppercase tracking-wider hover:bg-accent-yellow transition-colors duration-press">
+                <i class="pixelart-icons-font-share text-headline-md" aria-hidden="true"></i>
+                <span>COMPARTILHAR</span>
+              </button>
+            </div>
+          </div>
           <p class="font-body text-body-md text-on-surface max-w-prose text-pretty" data-design-text-token="body-md">
             Obrigado por chegar até aqui. Se não puder doar, compartilhar este site já é uma ajuda enorme.
           </p>
@@ -537,99 +540,104 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
 
   </div>
 
-
-<script>
-  // === Códigos BR Code Pix válidos (com CRC16 correto) ===
-  const PIX_PAYLOADS = {
-    "25": "00020126580014br.gov.bcb.pix013637c7df39-63cf-4244-83e0-61554bf93135520400005303986540525.005802BR5908CARAMELA6007ATIBAIA62070503***63041EE1",
-    "50": "00020126580014br.gov.bcb.pix013637c7df39-63cf-4244-83e0-61554bf93135520400005303986540550.005802BR5908CARAMELA6007ATIBAIA62070503***63046DB8",
-    "LIVRE": "00020126580014br.gov.bcb.pix013637c7df39-63cf-4244-83e0-61554bf931355204000053039865802BR5908CARAMELA6007ATIBAIA62070503***6304C6D7"
-  };
-
-  function copyPixKey(btn) {
-    var valor = btn.dataset.valor || "LIVRE";
-    var pixPayload = PIX_PAYLOADS[valor];
-
-    var label = btn.querySelector("[data-copy-label]");
-    var icon  = btn.querySelector("[data-copy-icon]");
-
-    function done(ok) {
-      if (label) label.textContent = ok ? "COPIADO!" : "ERRO";
-      if (icon)  icon.textContent  = ok ? "check" : "error";
-
-      setTimeout(function () {
-        if (label) label.textContent = btn.dataset.defaultLabel;
-        if (icon)  icon.textContent  = "content_copy";
-      }, 2500);
-    }
-
-    if (navigator.clipboard && navigator.clipboard.writeText) {
-      navigator.clipboard.writeText(pixPayload)
-        .then(function () { done(true); })
-        .catch(function () { done(fallbackCopy(pixPayload)); });
-    } else {
-      done(fallbackCopy(pixPayload));
-    }
-  }
-
-  function fallbackCopy(text) {
-    var ta = document.createElement("textarea");
-    ta.value = text;
-    ta.style.position = "fixed";
-    ta.style.opacity = "0";
-    document.body.appendChild(ta);
-    ta.focus();
-    ta.select();
-    var ok = false;
-    try { ok = document.execCommand("copy"); } catch (e) { ok = false; }
-    document.body.removeChild(ta);
-    return ok;
-  }
-</script>
- <script>
-  var TRACKING_URL = "https://script.google.com/macros/s/AKfycbyjGZtrK66ipc1SP-ZmMSY9exc_qI7UcCWVPBMMtFF9VnuPRDUcHHru6vxnUE7YAb_2/exec";
-
-  function trackClick(botao, valor) {
-    try {
-      fetch(TRACKING_URL, {
-        method: "POST",
-        mode: "no-cors",
-        headers: { "Content-Type": "text/plain" },
-        body: JSON.stringify({ botao: botao, valor: valor })
-      });
-    } catch (e) { }
-  }
-
-  // === Função de Compartilhamento ===
-  function sharePage() {
-    var shareData = {
-      title: 'Ajude a Caramela 🐕',
-      text: 'A Caramela foi abandonada e agora precisa da nossa ajuda. Veja como você pode contribuir com ração e cuidados veterinários.',
-      url: window.location.href
+  <script>
+    // === Códigos BR Code Pix válidos (com CRC16 correto) ===
+    const PIX_PAYLOADS = {
+      "25": "00020126580014br.gov.bcb.pix013637c7df39-63cf-4244-83e0-61554bf93135520400005303986540525.005802BR5908CARAMELA6007ATIBAIA62070503***63041EE1",
+      "50": "00020126580014br.gov.bcb.pix013637c7df39-63cf-4244-83e0-61554bf93135520400005303986540550.005802BR5908CARAMELA6007ATIBAIA62070503***63046DB8",
+      "LIVRE": "00020126580014br.gov.bcb.pix013637c7df39-63cf-4244-83e0-61554bf931355204000053039865802BR5908CARAMELA6007ATIBAIA62070503***6304C6D7"
     };
 
-    if (navigator.share) {
-      navigator.share(shareData)
-        .then(function () { trackClick('COMPARTILHAR', 'WEB_SHARE'); })
-        .catch(function (err) {
-          if (err.name !== 'AbortError') {
-            trackClick('COMPARTILHAR', 'FALLBACK');
-            fallbackShare(shareData.url);
-          }
-        });
-    } else {
-      trackClick('COMPARTILHAR', 'FALLBACK');
-      fallbackShare(shareData.url);
-    }
-  }
+    function copyPixKey(btn) {
+      var valor = btn.dataset.valor || "LIVRE";
+      var pixPayload = PIX_PAYLOADS[valor];
 
-  function fallbackShare(url) {
-    navigator.clipboard.writeText(url).then(function () {
-      alert('Link copiado! Cole onde quiser compartilhar.');
-    }).catch(function () {
-      prompt('Copie o link abaixo:', url);
-    });
-  }
-</script>
+      var label = btn.querySelector("[data-copy-label]");
+      var icon  = btn.querySelector("[data-copy-icon]");
+
+      function done(ok) {
+        if (label) label.textContent = ok ? "COPIADO!" : "ERRO";
+        if (icon)  icon.textContent  = ok ? "check" : "error";
+
+        setTimeout(function () {
+          if (label) label.textContent = btn.dataset.defaultLabel;
+          if (icon)  icon.textContent  = "content_copy";
+        }, 2500);
+      }
+
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(pixPayload)
+          .then(function () { done(true); })
+          .catch(function () { done(fallbackCopy(pixPayload)); });
+      } else {
+        done(fallbackCopy(pixPayload));
+      }
+    }
+
+    function fallbackCopy(text) {
+      var ta = document.createElement("textarea");
+      ta.value = text;
+      ta.style.position = "fixed";
+      ta.style.opacity = "0";
+      document.body.appendChild(ta);
+      ta.focus();
+      ta.select();
+      var ok = false;
+      try { ok = document.execCommand("copy"); } catch (e) { ok = false; }
+      document.body.removeChild(ta);
+      return ok;
+    }
+  </script>
+
+  <script>
+    // === Métrica de Cliques (Google Sheets) ===
+    // Sem cookies, sem dados pessoais - apenas contagem anônima
+    var TRACKING_URL = "https://script.google.com/macros/s/AKfycbyjGZtrK66ipc1SP-ZmMSY9exc_qI7UcCWVPBMMtFF9VnuPRDUcHHru6vxnUE7YAb_2/exec";
+
+    function trackClick(botao, valor) {
+      try {
+        fetch(TRACKING_URL, {
+          method: "POST",
+          mode: "no-cors",
+          headers: { "Content-Type": "text/plain" },
+          body: JSON.stringify({ botao: botao, valor: valor })
+        });
+      } catch (e) {
+        // Silencioso: se falhar, não atrapalha a doação
+      }
+    }
+
+    // === Função de Compartilhamento ===
+    function sharePage() {
+      var shareData = {
+        title: 'Ajude a Caramela 🐕',
+        text: 'A Caramela foi abandonada e agora precisa da nossa ajuda. Veja como você pode contribuir com ração e cuidados veterinários.',
+        url: window.location.href
+      };
+
+      if (navigator.share) {
+        navigator.share(shareData)
+          .then(function () { trackClick('COMPARTILHAR', 'WEB_SHARE'); })
+          .catch(function (err) {
+            if (err.name !== 'AbortError') {
+              trackClick('COMPARTILHAR', 'FALLBACK');
+              fallbackShare(shareData.url);
+            }
+          });
+      } else {
+        trackClick('COMPARTILHAR', 'FALLBACK');
+        fallbackShare(shareData.url);
+      }
+    }
+
+    function fallbackShare(url) {
+      navigator.clipboard.writeText(url).then(function () {
+        alert('Link copiado! Cole onde quiser compartilhar.');
+      }).catch(function () {
+        prompt('Copie o link abaixo:', url);
+      });
+    }
+  </script>
+
 </body>
 </html>
