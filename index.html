@@ -629,7 +629,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
           method: "POST",
           mode: "no-cors",
           headers: { "Content-Type": "text/plain" },
-          body: JSON.stringify({ botao: botao, valor: valor })
+         body: JSON.stringify({ botao: botao, valor: valor, token: "caramela-2026-seguro" })
         });
       } catch (e) {
         // Silencioso: se falhar, não atrapalha a doação
